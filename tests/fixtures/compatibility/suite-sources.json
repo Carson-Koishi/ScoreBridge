@@ -1,0 +1,68 @@
+[
+  {
+    "id": "03d-Rhythm-DottedDurations-Factors",
+    "file": "originals/03d-Rhythm-DottedDurations-Factors.musicxml",
+    "kind": "external-community-regression",
+    "softwareFamily": "unknown",
+    "source": "https://github.com/w3c-cg/musicxmlTestSuite/blob/77c19f7e819154c70ca1a1992e80dcda8ff82fea/xmlFiles/03d-Rhythm-DottedDurations-Factors.musicxml",
+    "commit": "77c19f7e819154c70ca1a1992e80dcda8ff82fea",
+    "license": "MIT",
+    "changes": "Text acquired from upstream raw endpoint; terminal newline normalized. Not claimed to be an untouched vendor export.",
+    "sha256": "1a84fcdae4bb6ee04ba19ec6a506ef40d2a85e6ad2f1996bbae398067d91ce34"
+  },
+  {
+    "id": "13e-KeySignatures-MidMeasure-Change",
+    "file": "originals/13e-KeySignatures-MidMeasure-Change.musicxml",
+    "kind": "external-community-regression",
+    "softwareFamily": "unknown",
+    "source": "https://github.com/w3c-cg/musicxmlTestSuite/blob/77c19f7e819154c70ca1a1992e80dcda8ff82fea/xmlFiles/13e-KeySignatures-MidMeasure-Change.musicxml",
+    "commit": "77c19f7e819154c70ca1a1992e80dcda8ff82fea",
+    "license": "MIT",
+    "changes": "Text acquired from upstream raw endpoint; terminal newline normalized. Not claimed to be an untouched vendor export.",
+    "sha256": "1606f21465d79c5ac44456f712fac03d619ceece8bef18c78e8f7de1b15d8e99"
+  },
+  {
+    "id": "33b-Spanners-Tie",
+    "file": "originals/33b-Spanners-Tie.musicxml",
+    "kind": "external-community-regression",
+    "softwareFamily": "unknown",
+    "source": "https://github.com/w3c-cg/musicxmlTestSuite/blob/77c19f7e819154c70ca1a1992e80dcda8ff82fea/xmlFiles/33b-Spanners-Tie.musicxml",
+    "commit": "77c19f7e819154c70ca1a1992e80dcda8ff82fea",
+    "license": "MIT",
+    "changes": "Text acquired from upstream raw endpoint; terminal newline normalized. Not claimed to be an untouched vendor export.",
+    "sha256": "748af2952913be4023f6e43993cc92668fb41f9ca4d639a80c284f85c393f70e"
+  },
+  {
+    "id": "42a-MultiVoice-TwoVoicesOnStaff-Lyrics",
+    "file": "originals/42a-MultiVoice-TwoVoicesOnStaff-Lyrics.musicxml",
+    "kind": "external-community-regression",
+    "softwareFamily": "unknown",
+    "source": "https://github.com/w3c-cg/musicxmlTestSuite/blob/77c19f7e819154c70ca1a1992e80dcda8ff82fea/xmlFiles/42a-MultiVoice-TwoVoicesOnStaff-Lyrics.musicxml",
+    "commit": "77c19f7e819154c70ca1a1992e80dcda8ff82fea",
+    "license": "MIT",
+    "changes": "Text acquired from upstream raw endpoint; terminal newline normalized. Not claimed to be an untouched vendor export.",
+    "sha256": "1f21a23a83b5fab73489f191085cbd51ac381887af1d5574e5ff5e932b084b25"
+  },
+  {
+    "id": "46d-PickupMeasure-ImplicitMeasures",
+    "file": "originals/46d-PickupMeasure-ImplicitMeasures.musicxml",
+    "kind": "external-community-regression",
+    "softwareFamily": "unknown",
+    "source": "https://github.com/w3c-cg/musicxmlTestSuite/blob/77c19f7e819154c70ca1a1992e80dcda8ff82fea/xmlFiles/46d-PickupMeasure-ImplicitMeasures.musicxml",
+    "commit": "77c19f7e819154c70ca1a1992e80dcda8ff82fea",
+    "license": "MIT",
+    "changes": "Text acquired from upstream raw endpoint; terminal newline normalized. Not claimed to be an untouched vendor export.",
+    "sha256": "4b2967a9ae59902e9d9b75cae887c04c2f0d380783aec4447284f8f21296b1b0"
+  },
+  {
+    "id": "90a-Compressed-MusicXML",
+    "file": "originals/90a-Compressed-MusicXML.mxl",
+    "kind": "external-community-regression",
+    "softwareFamily": "unknown",
+    "source": "https://raw.githubusercontent.com/w3c-cg/musicxmlTestSuite/77c19f7e819154c70ca1a1992e80dcda8ff82fea/xmlFiles/90a-Compressed-MusicXML.mxl",
+    "commit": "77c19f7e819154c70ca1a1992e80dcda8ff82fea",
+    "license": "MIT",
+    "changes": "Original MXL archive bytes retained.",
+    "sha256": "1747e96614d5733fff98a151e93fef582beb19dbc129cd1119f2a21afef3efbc"
+  }
+]

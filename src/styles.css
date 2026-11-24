@@ -1,0 +1,79 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: #ffffff;
+  --color-secondary: #eaf0ff;
+  --color-secondary-foreground: var(--foreground);
+  --color-muted: #f1f4f9;
+  --color-muted-foreground: #617087;
+  --color-accent: #edf1fc;
+  --color-accent-foreground: var(--foreground);
+  --color-destructive: #b03040;
+  --color-border: #e0e5ed;
+  --color-input: #cbd4e3;
+  --color-ring: var(--primary);
+  --font-sans: "Segoe UI", "Microsoft YaHei", "PingFang SC", sans-serif;
+  --font-brand: Georgia, "Times New Roman", serif;
+  --font-mono: "Cascadia Code", Consolas, monospace;
+}
+
+:root {
+  --background: #f3f5f8;
+  --foreground: #202a3a;
+  --card: #ffffff;
+  --primary: #315cec;
+  color-scheme: light;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+@layer base {
+  * { @apply border-border; }
+  body { @apply m-0 min-w-[320px] font-sans; }
+  button:not(:disabled), a { cursor: pointer; }
+  a:focus-visible { outline: 3px solid #315cec; outline-offset: 4px; }
+  ::selection { background: #dce5ff; color: #202a3a; }
+}
+
+.staff-lines {
+  background: linear-gradient(to bottom, transparent 0 15px, #e0e5ed 15px 16px, transparent 16px);
+  background-size: 100% 18px;
+  mask-image: linear-gradient(to right, transparent, black 25%, black 75%, transparent);
+}
+
+.skip-link { position: absolute; left: 1rem; top: -5rem; z-index: 50; padding: .8rem 1.2rem; background: white; border: 1px solid #315cec; }
+.skip-link:focus { top: 1rem; }
+
+.editor-field { display: flex; min-width: 0; flex-direction: column; gap: 7px; color: #617087; font-size: 11px; }
+.editor-field select { min-width: 0; width: 100%; border: 1px solid #cbd4e3; border-radius: 6px; padding: 9px 8px; background: white; color: #202a3a; font: 12px "Segoe UI", "Microsoft YaHei", sans-serif; }
+.editor-field select:focus-visible { outline: 2px solid #315cec; outline-offset: 2px; }
+.editor-field select:disabled { opacity: .5; }
+.score-panel-heading { display: flex; min-height: 66px; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 20px; border-bottom: 1px solid #e0e5ed; }
+.score-panel-heading h2 { display: flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 600; }
+.score-panel-heading > span { font-size: 11px; color: #617087; }
+.jianpu-event { cursor: pointer; outline: none; }
+.jianpu-event:hover .note-hitbox { fill: #f0f4ff; }
+.jianpu-event:focus-visible .note-hitbox { stroke: #315cec; stroke-width: 2; }
+.import-compact > section:first-child > div:first-child { display: none; }
+.import-compact > section:first-child > div:nth-child(2) { padding: 12px; }
+.import-compact .drop-zone { min-height: 64px; padding: 8px; }
+.import-compact .drop-zone > :not(button):not(input) { display: none; }
+.import-compact .drop-zone > button { margin-top: 0; }
+.import-compact > section:first-child > div > p { display: none; }
+.import-compact [aria-label="已导入的文件"] { padding: 16px; }
+.import-compact [aria-label="已导入的文件"] dl { margin-top: 12px; padding-top: 12px; }
+.import-compact [aria-label="已导入的文件"] > p { margin-top: 12px; padding-top: 12px; }
+@media (min-width: 768px) {
+  .import-compact { display: grid; grid-template-columns: 230px minmax(0,1fr); gap: 20px; align-items: start; }
+  .import-compact > * { margin: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}

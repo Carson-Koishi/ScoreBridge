@@ -1,0 +1,14 @@
+node_modules/
+dist/
+*.tsbuildinfo
+playwright-report/
+test-results/
+.env
+.env.*
+!.env.example
+__pycache__/
+
+qa-results/
+audit-output/
+/tmp/
+/output/

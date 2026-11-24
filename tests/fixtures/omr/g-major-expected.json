@@ -1,0 +1,83 @@
+{
+  "events": [
+    {
+      "pitch": 67,
+      "spelling": "G4",
+      "durationQ": 1.0,
+      "measure": "1",
+      "part": "P1",
+      "voice": "1"
+    },
+    {
+      "pitch": 69,
+      "spelling": "A4",
+      "durationQ": 1.0,
+      "measure": "1",
+      "part": "P1",
+      "voice": "1"
+    },
+    {
+      "pitch": 71,
+      "spelling": "B4",
+      "durationQ": 1.0,
+      "measure": "1",
+      "part": "P1",
+      "voice": "1"
+    },
+    {
+      "pitch": 72,
+      "spelling": "C5",
+      "durationQ": 1.0,
+      "measure": "1",
+      "part": "P1",
+      "voice": "1"
+    },
+    {
+      "pitch": 74,
+      "spelling": "D5",
+      "durationQ": 1.0,
+      "measure": "2",
+      "part": "P1",
+      "voice": "1"
+    },
+    {
+      "pitch": 76,
+      "spelling": "E5",
+      "durationQ": 1.0,
+      "measure": "2",
+      "part": "P1",
+      "voice": "1"
+    },
+    {
+      "pitch": 78,
+      "spelling": "F#5",
+      "durationQ": 1.0,
+      "measure": "2",
+      "part": "P1",
+      "voice": "1"
+    },
+    {
+      "pitch": 79,
+      "spelling": "G5",
+      "durationQ": 1.0,
+      "measure": "2",
+      "part": "P1",
+      "voice": "1"
+    }
+  ],
+  "measures": [
+    {
+      "number": "1",
+      "keyFifths": "1",
+      "beats": "4",
+      "beatType": "4"
+    },
+    {
+      "number": "2",
+      "keyFifths": null,
+      "beats": null,
+      "beatType": null
+    }
+  ],
+  "provenance": "Extracted directly from original XML before recognition; not recognition output"
+}

@@ -1,0 +1,6162 @@
+[
+  {
+    "id": "musescore-colour",
+    "voice": "1",
+    "tonality": "manual-C-major",
+    "evidence": "pdf-and-xml",
+    "note": "",
+    "measures": [
+      {
+        "events": [
+          {
+            "pitch": "C5",
+            "duration": "4",
+            "type": "whole",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "unknown"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "C#5",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              1,
+              1,
+              1
+            ],
+            "accidental": "sharp",
+            "onset": "0"
+          },
+          {
+            "pitch": "R",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "1"
+          },
+          {
+            "pitch": "R",
+            "duration": "2",
+            "type": "half",
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "2"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "unknown"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "1/16",
+            "type": "64th",
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          },
+          {
+            "pitch": "R",
+            "duration": "1/16",
+            "type": "64th",
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "1/16"
+          },
+          {
+            "pitch": "R",
+            "duration": "1/8",
+            "type": "32nd",
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "1/8"
+          },
+          {
+            "pitch": "R",
+            "duration": "1/4",
+            "type": "16th",
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "1/4"
+          },
+          {
+            "pitch": "R",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "1/2"
+          },
+          {
+            "pitch": "R",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "1"
+          },
+          {
+            "pitch": "R",
+            "duration": "2",
+            "type": "half",
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "2"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "unknown"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "3/2",
+            "type": "quarter",
+            "dots": 1,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          },
+          {
+            "pitch": "R",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "3/2"
+          },
+          {
+            "pitch": "R",
+            "duration": "2",
+            "type": "half",
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "2"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "unknown"
+        ],
+        "tonic": "C",
+        "implicit": false
+      }
+    ],
+    "ties": []
+  },
+  {
+    "id": "dorico-colour",
+    "voice": "1",
+    "tonality": "score",
+    "evidence": "pdf-and-xml",
+    "note": "",
+    "measures": [
+      {
+        "events": [
+          {
+            "pitch": "C5",
+            "duration": "4",
+            "type": "whole",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "C#5",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              1,
+              1,
+              1
+            ],
+            "accidental": "sharp",
+            "onset": "0"
+          },
+          {
+            "pitch": "R",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "1"
+          },
+          {
+            "pitch": "R",
+            "duration": "2",
+            "type": "half",
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "2"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "1/8",
+            "type": "32nd",
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          },
+          {
+            "pitch": "R",
+            "duration": "1/8",
+            "type": "32nd",
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "1/8"
+          },
+          {
+            "pitch": "R",
+            "duration": "1/4",
+            "type": "16th",
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "1/4"
+          },
+          {
+            "pitch": "R",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "1/2"
+          },
+          {
+            "pitch": "R",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "1"
+          },
+          {
+            "pitch": "R",
+            "duration": "2",
+            "type": "half",
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "2"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "3/2",
+            "type": "quarter",
+            "dots": 1,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          },
+          {
+            "pitch": "R",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "3/2"
+          },
+          {
+            "pitch": "R",
+            "duration": "2",
+            "type": "half",
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "2"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      }
+    ],
+    "ties": []
+  },
+  {
+    "id": "sibelius-colour",
+    "voice": "1",
+    "tonality": "score",
+    "evidence": "pdf-and-xml",
+    "note": "",
+    "measures": [
+      {
+        "events": [
+          {
+            "pitch": "C5",
+            "duration": "4",
+            "type": "whole",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "C#5",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              1,
+              1,
+              1
+            ],
+            "accidental": "sharp",
+            "onset": "0"
+          },
+          {
+            "pitch": "R",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "1"
+          },
+          {
+            "pitch": "R",
+            "duration": "2",
+            "type": "half",
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "2"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "1/16",
+            "type": "64th",
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          },
+          {
+            "pitch": "R",
+            "duration": "1/16",
+            "type": "64th",
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "1/16"
+          },
+          {
+            "pitch": "R",
+            "duration": "1/8",
+            "type": "32nd",
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "1/8"
+          },
+          {
+            "pitch": "R",
+            "duration": "1/4",
+            "type": "16th",
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "1/4"
+          },
+          {
+            "pitch": "R",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "1/2"
+          },
+          {
+            "pitch": "R",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "1"
+          },
+          {
+            "pitch": "R",
+            "duration": "2",
+            "type": "half",
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "2"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "3/2",
+            "type": "quarter",
+            "dots": 1,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          },
+          {
+            "pitch": "R",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "3/2"
+          },
+          {
+            "pitch": "R",
+            "duration": "2",
+            "type": "half",
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "2"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      }
+    ],
+    "ties": []
+  },
+  {
+    "id": "finale-colour",
+    "voice": "1",
+    "tonality": "score",
+    "evidence": "pdf-and-xml",
+    "note": "",
+    "measures": [
+      {
+        "events": [
+          {
+            "pitch": "C4",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              0
+            ],
+            "accidental": null,
+            "onset": "0"
+          },
+          {
+            "pitch": "D4",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              2,
+              0,
+              0
+            ],
+            "accidental": null,
+            "onset": "1"
+          },
+          {
+            "pitch": "E4",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              3,
+              0,
+              0
+            ],
+            "accidental": null,
+            "onset": "2"
+          },
+          {
+            "pitch": "F4",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              4,
+              0,
+              0
+            ],
+            "accidental": null,
+            "onset": "3"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "G4",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              5,
+              0,
+              0
+            ],
+            "accidental": null,
+            "onset": "0"
+          },
+          {
+            "pitch": "A4",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              6,
+              0,
+              0
+            ],
+            "accidental": null,
+            "onset": "1"
+          },
+          {
+            "pitch": "B4",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              7,
+              0,
+              0
+            ],
+            "accidental": null,
+            "onset": "2"
+          },
+          {
+            "pitch": "C5",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "3"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      }
+    ],
+    "ties": []
+  },
+  {
+    "id": "musescore-fermata",
+    "voice": "1",
+    "tonality": "manual-C-major",
+    "evidence": "pdf-plus-xml-difference",
+    "note": "MuseScore XML has a final 29th empty bar not visible in the supplied 28-bar PDF.",
+    "measures": [
+      {
+        "events": [
+          {
+            "pitch": "C5",
+            "duration": "4",
+            "type": "whole",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "unknown"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "C5",
+            "duration": "4",
+            "type": "whole",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "unknown"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "C5",
+            "duration": "4",
+            "type": "whole",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "unknown"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "C5",
+            "duration": "4",
+            "type": "whole",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "unknown"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "C5",
+            "duration": "4",
+            "type": "whole",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "unknown"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "C5",
+            "duration": "4",
+            "type": "whole",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "unknown"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "C5",
+            "duration": "4",
+            "type": "whole",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "unknown"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "4",
+            "type": null,
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "unknown"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "4",
+            "type": null,
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "unknown"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "4",
+            "type": null,
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "unknown"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "4",
+            "type": null,
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "unknown"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "4",
+            "type": null,
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "unknown"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "4",
+            "type": null,
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "unknown"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "4",
+            "type": null,
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "unknown"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "C5",
+            "duration": "4",
+            "type": "whole",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "unknown"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "C5",
+            "duration": "4",
+            "type": "whole",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "unknown"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "C5",
+            "duration": "4",
+            "type": "whole",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "unknown"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "C5",
+            "duration": "4",
+            "type": "whole",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "unknown"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "C5",
+            "duration": "4",
+            "type": "whole",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "unknown"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "C5",
+            "duration": "4",
+            "type": "whole",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "unknown"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "C5",
+            "duration": "4",
+            "type": "whole",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "unknown"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "4",
+            "type": null,
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "unknown"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "4",
+            "type": null,
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "unknown"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "4",
+            "type": null,
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "unknown"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "4",
+            "type": null,
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "unknown"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "4",
+            "type": null,
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "unknown"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "4",
+            "type": null,
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "unknown"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "4",
+            "type": null,
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "unknown"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "4",
+            "type": null,
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "unknown"
+        ],
+        "tonic": "C",
+        "implicit": false
+      }
+    ],
+    "ties": []
+  },
+  {
+    "id": "dorico-fermata",
+    "voice": "1",
+    "tonality": "score",
+    "evidence": "pdf-and-xml",
+    "note": "",
+    "measures": [
+      {
+        "events": [
+          {
+            "pitch": "C5",
+            "duration": "4",
+            "type": "whole",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "C5",
+            "duration": "4",
+            "type": "whole",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "C5",
+            "duration": "4",
+            "type": "whole",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "C5",
+            "duration": "4",
+            "type": "whole",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "C5",
+            "duration": "4",
+            "type": "whole",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "C5",
+            "duration": "4",
+            "type": "whole",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "C5",
+            "duration": "4",
+            "type": "whole",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "C5",
+            "duration": "4",
+            "type": "whole",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "4",
+            "type": "whole",
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "4",
+            "type": "whole",
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "4",
+            "type": "whole",
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "4",
+            "type": "whole",
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "4",
+            "type": "whole",
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "4",
+            "type": "whole",
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "4",
+            "type": "whole",
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "4",
+            "type": "whole",
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "C5",
+            "duration": "4",
+            "type": "whole",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "C5",
+            "duration": "4",
+            "type": "whole",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "C5",
+            "duration": "4",
+            "type": "whole",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "C5",
+            "duration": "4",
+            "type": "whole",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "C5",
+            "duration": "4",
+            "type": "whole",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "C5",
+            "duration": "4",
+            "type": "whole",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "C5",
+            "duration": "4",
+            "type": "whole",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "C5",
+            "duration": "4",
+            "type": "whole",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "4",
+            "type": "whole",
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "4",
+            "type": "whole",
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "4",
+            "type": "whole",
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "4",
+            "type": "whole",
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "4",
+            "type": "whole",
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "4",
+            "type": "whole",
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "4",
+            "type": "whole",
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "4",
+            "type": "whole",
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      }
+    ],
+    "ties": []
+  },
+  {
+    "id": "sibelius-fermata",
+    "voice": "1",
+    "tonality": "score",
+    "evidence": "pdf-and-xml",
+    "note": "",
+    "measures": [
+      {
+        "events": [
+          {
+            "pitch": "C5",
+            "duration": "4",
+            "type": "whole",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "C5",
+            "duration": "4",
+            "type": "whole",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "C5",
+            "duration": "4",
+            "type": "whole",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "C5",
+            "duration": "4",
+            "type": "whole",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "C5",
+            "duration": "4",
+            "type": "whole",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "4",
+            "type": "whole",
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "4",
+            "type": "whole",
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "4",
+            "type": "whole",
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "4",
+            "type": "whole",
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "4",
+            "type": "whole",
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "4",
+            "type": "whole",
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "C5",
+            "duration": "4",
+            "type": "whole",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "C5",
+            "duration": "4",
+            "type": "whole",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "C5",
+            "duration": "4",
+            "type": "whole",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "4",
+            "type": "whole",
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "4",
+            "type": "whole",
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "4",
+            "type": "whole",
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "4",
+            "type": "whole",
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      }
+    ],
+    "ties": []
+  },
+  {
+    "id": "finale-fermata",
+    "voice": "1",
+    "tonality": "score",
+    "evidence": "pdf-and-xml",
+    "note": "",
+    "measures": [
+      {
+        "events": [
+          {
+            "pitch": "C5",
+            "duration": "4",
+            "type": "whole",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "C5",
+            "duration": "4",
+            "type": "whole",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      }
+    ],
+    "ties": []
+  },
+  {
+    "id": "sibelius-keysignature",
+    "voice": "1",
+    "tonality": "score",
+    "evidence": "pdf-and-xml",
+    "note": "",
+    "measures": [
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "4",
+            "type": "whole",
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          1,
+          "major"
+        ],
+        "tonic": "G",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "4",
+            "type": "whole",
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          2,
+          "major"
+        ],
+        "tonic": "D",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "4",
+            "type": "whole",
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          3,
+          "major"
+        ],
+        "tonic": "A",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "4",
+            "type": "whole",
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          4,
+          "major"
+        ],
+        "tonic": "E",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "4",
+            "type": "whole",
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          5,
+          "major"
+        ],
+        "tonic": "B",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "4",
+            "type": "whole",
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          6,
+          "major"
+        ],
+        "tonic": "F#",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "4",
+            "type": "whole",
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          7,
+          "major"
+        ],
+        "tonic": "C#",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "4",
+            "type": "whole",
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          -1,
+          "major"
+        ],
+        "tonic": "F",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "4",
+            "type": "whole",
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          -2,
+          "major"
+        ],
+        "tonic": "Bb",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "4",
+            "type": "whole",
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          -3,
+          "major"
+        ],
+        "tonic": "Eb",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "4",
+            "type": "whole",
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          -4,
+          "major"
+        ],
+        "tonic": "Ab",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "4",
+            "type": "whole",
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          -5,
+          "major"
+        ],
+        "tonic": "Db",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "4",
+            "type": "whole",
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          -6,
+          "major"
+        ],
+        "tonic": "Gb",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "4",
+            "type": "whole",
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          -7,
+          "major"
+        ],
+        "tonic": "Cb",
+        "implicit": false
+      }
+    ],
+    "ties": []
+  },
+  {
+    "id": "finale-keysignature",
+    "voice": "1",
+    "tonality": "score",
+    "evidence": "pdf-and-xml",
+    "note": "",
+    "measures": [
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "4",
+            "type": null,
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          1,
+          "major"
+        ],
+        "tonic": "G",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "4",
+            "type": null,
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          2,
+          "major"
+        ],
+        "tonic": "D",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "4",
+            "type": null,
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          3,
+          "major"
+        ],
+        "tonic": "A",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "4",
+            "type": null,
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          4,
+          "major"
+        ],
+        "tonic": "E",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "4",
+            "type": null,
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          5,
+          "major"
+        ],
+        "tonic": "B",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "4",
+            "type": null,
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          6,
+          "major"
+        ],
+        "tonic": "F#",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "4",
+            "type": null,
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          7,
+          "major"
+        ],
+        "tonic": "C#",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "4",
+            "type": null,
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          -1,
+          "major"
+        ],
+        "tonic": "F",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "4",
+            "type": null,
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          -2,
+          "major"
+        ],
+        "tonic": "Bb",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "4",
+            "type": null,
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          -3,
+          "major"
+        ],
+        "tonic": "Eb",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "4",
+            "type": null,
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          -4,
+          "major"
+        ],
+        "tonic": "Ab",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "4",
+            "type": null,
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          -5,
+          "major"
+        ],
+        "tonic": "Db",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "4",
+            "type": null,
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          -6,
+          "major"
+        ],
+        "tonic": "Gb",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "4",
+            "type": null,
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          -7,
+          "major"
+        ],
+        "tonic": "Cb",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "4",
+            "type": null,
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          -7,
+          "major"
+        ],
+        "tonic": "Cb",
+        "implicit": false
+      }
+    ],
+    "ties": []
+  },
+  {
+    "id": "musescore-timesignatures",
+    "voice": "1",
+    "tonality": "manual-C-major",
+    "evidence": "pdf-plus-xml-difference",
+    "note": "The XML additionally contains 1024/64 before the final 2048/4 bar; the supplied PDF omits it. XML duration is independently checked as 64 quarters.",
+    "measures": [
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "2",
+            "type": null,
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "2/4",
+        "key": [
+          0,
+          "unknown"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "3",
+            "type": null,
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "3/4",
+        "key": [
+          0,
+          "unknown"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "4",
+            "type": null,
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "unknown"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "5",
+            "type": null,
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "5/4",
+        "key": [
+          0,
+          "unknown"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "6",
+            "type": null,
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "6/4",
+        "key": [
+          0,
+          "unknown"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "3/2",
+            "type": null,
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "3/8",
+        "key": [
+          0,
+          "unknown"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "2",
+            "type": null,
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/8",
+        "key": [
+          0,
+          "unknown"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "5/2",
+            "type": null,
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "5/8",
+        "key": [
+          0,
+          "unknown"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "3",
+            "type": null,
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "6/8",
+        "key": [
+          0,
+          "unknown"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "7/2",
+            "type": null,
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "7/8",
+        "key": [
+          0,
+          "unknown"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "9/2",
+            "type": null,
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "9/8",
+        "key": [
+          0,
+          "unknown"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "6",
+            "type": null,
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "12/8",
+        "key": [
+          0,
+          "unknown"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "4",
+            "type": null,
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "unknown"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "4",
+            "type": null,
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "2/2",
+        "key": [
+          0,
+          "unknown"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "4",
+            "type": null,
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "2/2",
+        "key": [
+          0,
+          "unknown"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "6",
+            "type": null,
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "3/2",
+        "key": [
+          0,
+          "unknown"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "8",
+            "type": null,
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/2",
+        "key": [
+          0,
+          "unknown"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "4",
+            "type": null,
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "2/2",
+        "key": [
+          0,
+          "unknown"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "9/2",
+            "type": null,
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "9/8",
+        "key": [
+          0,
+          "unknown"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "5/2",
+            "type": null,
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "3+2/8",
+        "key": [
+          0,
+          "unknown"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "1/8",
+            "type": null,
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/128",
+        "key": [
+          0,
+          "unknown"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "64",
+            "type": null,
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "1024/64",
+        "key": [
+          0,
+          "unknown"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "2048",
+            "type": null,
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "2048/4",
+        "key": [
+          0,
+          "unknown"
+        ],
+        "tonic": "C",
+        "implicit": false
+      }
+    ],
+    "ties": []
+  },
+  {
+    "id": "sibelius-timesignatures",
+    "voice": "1",
+    "tonality": "score",
+    "evidence": "pdf-and-xml",
+    "note": "",
+    "measures": [
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "2",
+            "type": "whole",
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "2/4",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "4",
+            "type": "whole",
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "2/2",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "4",
+            "type": "whole",
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "2/2",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "6",
+            "type": "whole",
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "3/2",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "3",
+            "type": "whole",
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "3/4",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "3/2",
+            "type": "whole",
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "3/8",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "4",
+            "type": "whole",
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "4",
+            "type": "whole",
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "5",
+            "type": "whole",
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "5/4",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "5/2",
+            "type": "whole",
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "5/8",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "6",
+            "type": "whole",
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "6/4",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "3",
+            "type": "whole",
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "6/8",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "7/2",
+            "type": "whole",
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "7/8",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "9/2",
+            "type": "whole",
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "9/8",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "6",
+            "type": "whole",
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "12/8",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "126",
+            "type": "whole",
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "126/4",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "1/16",
+            "type": "whole",
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "1/64",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      }
+    ],
+    "ties": []
+  },
+  {
+    "id": "dorico-articulation",
+    "voice": "1",
+    "tonality": "score",
+    "evidence": "pdf-and-xml",
+    "note": "",
+    "measures": [
+      {
+        "events": [
+          {
+            "pitch": "C5",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "0"
+          },
+          {
+            "pitch": "C5",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "1"
+          },
+          {
+            "pitch": "C5",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "2"
+          },
+          {
+            "pitch": "C5",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "3"
+          },
+          {
+            "pitch": "C5",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "4"
+          }
+        ],
+        "time": "5/4",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "C5",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "0"
+          },
+          {
+            "pitch": "C5",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "1"
+          },
+          {
+            "pitch": "C5",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "2"
+          },
+          {
+            "pitch": "C5",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "3"
+          },
+          {
+            "pitch": "C5",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "4"
+          }
+        ],
+        "time": "5/4",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "C5",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "0"
+          },
+          {
+            "pitch": "C5",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "1"
+          },
+          {
+            "pitch": "C5",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "2"
+          },
+          {
+            "pitch": "C5",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "3"
+          },
+          {
+            "pitch": "C5",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "4"
+          }
+        ],
+        "time": "5/4",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "C5",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "0"
+          },
+          {
+            "pitch": "C5",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "1"
+          },
+          {
+            "pitch": "C5",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "2"
+          },
+          {
+            "pitch": "C5",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "3"
+          },
+          {
+            "pitch": "C5",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "4"
+          }
+        ],
+        "time": "5/4",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "C5",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "0"
+          },
+          {
+            "pitch": "C5",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "1"
+          },
+          {
+            "pitch": "C5",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "2"
+          },
+          {
+            "pitch": "C5",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "3"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "F4",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              4,
+              0,
+              0
+            ],
+            "accidental": null,
+            "onset": "0"
+          },
+          {
+            "pitch": "F4",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              4,
+              0,
+              0
+            ],
+            "accidental": null,
+            "onset": "1"
+          },
+          {
+            "pitch": "F4",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              4,
+              0,
+              0
+            ],
+            "accidental": null,
+            "onset": "2"
+          },
+          {
+            "pitch": "F4",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              4,
+              0,
+              0
+            ],
+            "accidental": null,
+            "onset": "3"
+          },
+          {
+            "pitch": "F4",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              4,
+              0,
+              0
+            ],
+            "accidental": null,
+            "onset": "4"
+          }
+        ],
+        "time": "5/4",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "F4",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              4,
+              0,
+              0
+            ],
+            "accidental": null,
+            "onset": "0"
+          },
+          {
+            "pitch": "F4",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              4,
+              0,
+              0
+            ],
+            "accidental": null,
+            "onset": "1"
+          },
+          {
+            "pitch": "F4",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              4,
+              0,
+              0
+            ],
+            "accidental": null,
+            "onset": "2"
+          },
+          {
+            "pitch": "F4",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              4,
+              0,
+              0
+            ],
+            "accidental": null,
+            "onset": "3"
+          },
+          {
+            "pitch": "F4",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              4,
+              0,
+              0
+            ],
+            "accidental": null,
+            "onset": "4"
+          }
+        ],
+        "time": "5/4",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "F4",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              4,
+              0,
+              0
+            ],
+            "accidental": null,
+            "onset": "0"
+          },
+          {
+            "pitch": "F4",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              4,
+              0,
+              0
+            ],
+            "accidental": null,
+            "onset": "1"
+          },
+          {
+            "pitch": "F4",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              4,
+              0,
+              0
+            ],
+            "accidental": null,
+            "onset": "2"
+          },
+          {
+            "pitch": "F4",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              4,
+              0,
+              0
+            ],
+            "accidental": null,
+            "onset": "3"
+          },
+          {
+            "pitch": "F4",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              4,
+              0,
+              0
+            ],
+            "accidental": null,
+            "onset": "4"
+          }
+        ],
+        "time": "5/4",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "F4",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              4,
+              0,
+              0
+            ],
+            "accidental": null,
+            "onset": "0"
+          },
+          {
+            "pitch": "F4",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              4,
+              0,
+              0
+            ],
+            "accidental": null,
+            "onset": "1"
+          },
+          {
+            "pitch": "F4",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              4,
+              0,
+              0
+            ],
+            "accidental": null,
+            "onset": "2"
+          },
+          {
+            "pitch": "F4",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              4,
+              0,
+              0
+            ],
+            "accidental": null,
+            "onset": "3"
+          },
+          {
+            "pitch": "F4",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              4,
+              0,
+              0
+            ],
+            "accidental": null,
+            "onset": "4"
+          }
+        ],
+        "time": "5/4",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "F4",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              4,
+              0,
+              0
+            ],
+            "accidental": null,
+            "onset": "0"
+          },
+          {
+            "pitch": "F4",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              4,
+              0,
+              0
+            ],
+            "accidental": null,
+            "onset": "1"
+          },
+          {
+            "pitch": "F4",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              4,
+              0,
+              0
+            ],
+            "accidental": null,
+            "onset": "2"
+          },
+          {
+            "pitch": "F4",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              4,
+              0,
+              0
+            ],
+            "accidental": null,
+            "onset": "3"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      }
+    ],
+    "ties": []
+  },
+  {
+    "id": "sibelius-articulation",
+    "voice": "1",
+    "tonality": "score",
+    "evidence": "pdf-and-xml",
+    "note": "",
+    "measures": [
+      {
+        "events": [
+          {
+            "pitch": "C5",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "0"
+          },
+          {
+            "pitch": "C5",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "1"
+          },
+          {
+            "pitch": "C5",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "2"
+          },
+          {
+            "pitch": "C5",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "3"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "C5",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "0"
+          },
+          {
+            "pitch": "C5",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "1"
+          },
+          {
+            "pitch": "C5",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "2"
+          },
+          {
+            "pitch": "C5",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "3"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "C5",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "0"
+          },
+          {
+            "pitch": "C5",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "1"
+          },
+          {
+            "pitch": "C5",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "2"
+          },
+          {
+            "pitch": "C5",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "3"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "C5",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "0"
+          },
+          {
+            "pitch": "C5",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "1"
+          },
+          {
+            "pitch": "C5",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "2"
+          },
+          {
+            "pitch": "C5",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "3"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "C5",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "0"
+          },
+          {
+            "pitch": "C5",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "1"
+          },
+          {
+            "pitch": "C5",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "2"
+          },
+          {
+            "pitch": "C5",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "3"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "C5",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "0"
+          },
+          {
+            "pitch": "C5",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "1"
+          },
+          {
+            "pitch": "C5",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "2"
+          },
+          {
+            "pitch": "C5",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "3"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "C5",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "0"
+          },
+          {
+            "pitch": "C5",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "1"
+          },
+          {
+            "pitch": "C5",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "2"
+          },
+          {
+            "pitch": "C5",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "3"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "C5",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "0"
+          },
+          {
+            "pitch": "C5",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "1"
+          },
+          {
+            "pitch": "C5",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "2"
+          },
+          {
+            "pitch": "C5",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "3"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "C5",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "0"
+          },
+          {
+            "pitch": "C5",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "1"
+          },
+          {
+            "pitch": "C5",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "2"
+          },
+          {
+            "pitch": "C5",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "3"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "C5",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "0"
+          },
+          {
+            "pitch": "C5",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "1"
+          },
+          {
+            "pitch": "C5",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "2"
+          },
+          {
+            "pitch": "C5",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "3"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "C5",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "0"
+          },
+          {
+            "pitch": "R",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "1"
+          },
+          {
+            "pitch": "R",
+            "duration": "2",
+            "type": "half",
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "2"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      }
+    ],
+    "ties": []
+  },
+  {
+    "id": "finale-articulation",
+    "voice": "1",
+    "tonality": "score",
+    "evidence": "pdf-and-xml",
+    "note": "",
+    "measures": [
+      {
+        "events": [
+          {
+            "pitch": "C5",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "0"
+          },
+          {
+            "pitch": "C5",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "1"
+          },
+          {
+            "pitch": "C5",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "2"
+          },
+          {
+            "pitch": "C5",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "3"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "C5",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "0"
+          },
+          {
+            "pitch": "C5",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "1"
+          },
+          {
+            "pitch": "C5",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "2"
+          },
+          {
+            "pitch": "C5",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "3"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "C5",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "0"
+          },
+          {
+            "pitch": "F4",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              4,
+              0,
+              0
+            ],
+            "accidental": null,
+            "onset": "1"
+          },
+          {
+            "pitch": "F4",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              4,
+              0,
+              0
+            ],
+            "accidental": null,
+            "onset": "2"
+          },
+          {
+            "pitch": "F4",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              4,
+              0,
+              0
+            ],
+            "accidental": null,
+            "onset": "3"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "F4",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              4,
+              0,
+              0
+            ],
+            "accidental": null,
+            "onset": "0"
+          },
+          {
+            "pitch": "F4",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              4,
+              0,
+              0
+            ],
+            "accidental": null,
+            "onset": "1"
+          },
+          {
+            "pitch": "F4",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              4,
+              0,
+              0
+            ],
+            "accidental": null,
+            "onset": "2"
+          },
+          {
+            "pitch": "F4",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              4,
+              0,
+              0
+            ],
+            "accidental": null,
+            "onset": "3"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "F4",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              4,
+              0,
+              0
+            ],
+            "accidental": null,
+            "onset": "0"
+          },
+          {
+            "pitch": "F4",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              4,
+              0,
+              0
+            ],
+            "accidental": null,
+            "onset": "1"
+          },
+          {
+            "pitch": "R",
+            "duration": "2",
+            "type": "half",
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "2"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      }
+    ],
+    "ties": []
+  },
+  {
+    "id": "13e-KeySignatures-MidMeasure-Change",
+    "voice": "1",
+    "tonality": "manual-C-major",
+    "evidence": "independent-xml-transcription",
+    "note": "All four sounding pitches are natural G4. Manual C is explicitly fixed for the whole score, not inferred modes for each key.",
+    "measures": [
+      {
+        "events": [
+          {
+            "pitch": "G4",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              5,
+              0,
+              0
+            ],
+            "accidental": null,
+            "key": [
+              2,
+              "unknown"
+            ],
+            "onset": "0"
+          },
+          {
+            "pitch": "G4",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              5,
+              0,
+              0
+            ],
+            "accidental": null,
+            "key": [
+              -2,
+              "unknown"
+            ],
+            "onset": "1"
+          },
+          {
+            "pitch": "G4",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              5,
+              0,
+              0
+            ],
+            "accidental": null,
+            "key": [
+              0,
+              "unknown"
+            ],
+            "onset": "2"
+          },
+          {
+            "pitch": "G4",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              5,
+              0,
+              0
+            ],
+            "accidental": null,
+            "key": [
+              7,
+              "unknown"
+            ],
+            "onset": "3"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          2,
+          "unknown"
+        ],
+        "tonic": "C",
+        "implicit": false
+      }
+    ],
+    "ties": []
+  },
+  {
+    "id": "33b-Spanners-Tie",
+    "voice": "1",
+    "tonality": "manual-C-major",
+    "evidence": "independent-xml-transcription",
+    "note": "",
+    "measures": [
+      {
+        "events": [
+          {
+            "pitch": "F4",
+            "duration": "4",
+            "type": "whole",
+            "dots": 0,
+            "jianpu": [
+              4,
+              0,
+              0
+            ],
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "unknown"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "F4",
+            "duration": "4",
+            "type": "whole",
+            "dots": 0,
+            "jianpu": [
+              4,
+              0,
+              0
+            ],
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "unknown"
+        ],
+        "tonic": "C",
+        "implicit": false
+      }
+    ],
+    "ties": [
+      [
+        0,
+        0,
+        1,
+        0
+      ]
+    ]
+  },
+  {
+    "id": "42a-MultiVoice-TwoVoicesOnStaff-Lyrics",
+    "voice": "1",
+    "tonality": "score",
+    "evidence": "independent-xml-transcription",
+    "note": "",
+    "measures": [
+      {
+        "events": [
+          {
+            "pitch": "E5",
+            "duration": "2",
+            "type": "half",
+            "dots": 0,
+            "jianpu": [
+              3,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "0"
+          },
+          {
+            "pitch": "D5",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              2,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "2"
+          },
+          {
+            "pitch": "B4",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              7,
+              0,
+              0
+            ],
+            "accidental": null,
+            "onset": "3"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          },
+          {
+            "pitch": "D5",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              2,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "1"
+          },
+          {
+            "pitch": "B3",
+            "duration": "3/2",
+            "type": "quarter",
+            "dots": 1,
+            "jianpu": [
+              7,
+              0,
+              -1
+            ],
+            "accidental": null,
+            "onset": "2"
+          },
+          {
+            "pitch": "C5",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "7/2"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "4",
+            "type": null,
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      }
+    ],
+    "ties": []
+  },
+  {
+    "id": "42a-MultiVoice-TwoVoicesOnStaff-Lyrics",
+    "voice": "2",
+    "tonality": "score",
+    "evidence": "independent-xml-transcription",
+    "note": "Voice 2 has no event in bar 3; preserve an empty selection, do not invent the voice-1 rest.",
+    "measures": [
+      {
+        "events": [
+          {
+            "pitch": "C5",
+            "duration": "2",
+            "type": "half",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "onset": "0"
+          },
+          {
+            "pitch": "B4",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              7,
+              0,
+              0
+            ],
+            "accidental": null,
+            "onset": "2"
+          },
+          {
+            "pitch": "G4",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              5,
+              0,
+              0
+            ],
+            "accidental": null,
+            "onset": "3"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [
+          {
+            "pitch": "R",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "onset": "0"
+          },
+          {
+            "pitch": "B4",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              7,
+              0,
+              0
+            ],
+            "accidental": null,
+            "onset": "1"
+          },
+          {
+            "pitch": "G3",
+            "duration": "3/2",
+            "type": "quarter",
+            "dots": 1,
+            "jianpu": [
+              5,
+              0,
+              -1
+            ],
+            "accidental": null,
+            "onset": "2"
+          },
+          {
+            "pitch": "A4",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              6,
+              0,
+              0
+            ],
+            "accidental": null,
+            "onset": "7/2"
+          }
+        ],
+        "time": "4/4",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      },
+      {
+        "events": [],
+        "time": "4/4",
+        "key": [
+          0,
+          "major"
+        ],
+        "tonic": "C",
+        "implicit": false
+      }
+    ],
+    "ties": []
+  },
+  {
+    "id": "90a-Compressed-MusicXML",
+    "voice": "1",
+    "tonality": "score",
+    "evidence": "embedded-pdf-and-xml",
+    "note": "Community hand-crafted fixture, not a notation-software export.",
+    "measures": [
+      {
+        "events": [
+          {
+            "pitch": "C#4",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              3,
+              0,
+              -1
+            ],
+            "accidental": null,
+            "onset": "0"
+          },
+          {
+            "pitch": "C#4",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              3,
+              0,
+              -1
+            ],
+            "accidental": null,
+            "onset": "1"
+          },
+          {
+            "pitch": "C#4",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              3,
+              0,
+              -1
+            ],
+            "accidental": null,
+            "onset": "2"
+          },
+          {
+            "pitch": "C#4",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              3,
+              0,
+              -1
+            ],
+            "accidental": null,
+            "onset": "3"
+          }
+        ],
+        "time": "2/2",
+        "key": [
+          3,
+          "major"
+        ],
+        "tonic": "A",
+        "implicit": false
+      }
+    ],
+    "ties": []
+  }
+]

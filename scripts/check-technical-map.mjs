@@ -1,0 +1,43 @@
+import { chromium } from '@playwright/test';
+import { fileURLToPath, pathToFileURL } from 'node:url';
+import { resolve, dirname } from 'node:path';
+import { readFileSync } from 'node:fs';
+
+const base = resolve(dirname(fileURLToPath(import.meta.url)), '..');
+const stem = 'ScoreBridge-整体技术思维导图-2026-11-14';
+const browser = await chromium.launch({channel:'msedge', headless:true});
+const page = await browser.newPage({viewport:{width:1500,height:1120}, deviceScaleFactor:1});
+const errors=[];
+page.on('pageerror', e=>errors.push(e.message));
+try {
+  await page.goto(pathToFileURL(resolve(base,'docs',stem+'.html')).href);
+  await page.locator('.map-node').first().waitFor();
+  if(await page.locator('.map-node').count()!==10)throw Error('Overview count');
+  await page.locator('#zoom').fill('80');
+  await page.locator('#zoom').dispatchEvent('input');
+  await page.screenshot({path:resolve(base,'docs',stem+'-预览.png'),fullPage:false});
+  await page.locator('nav button').filter({hasText:'06 ·'}).click();
+  if(!(await page.locator('#detail').innerText()).includes('8151') && !(await page.locator('#detail').innerText()).includes('8GB'))throw Error('Missing hardware');
+  const collapsed=await page.locator('.map-node').count();
+  await page.locator('#expand').click();
+  const expanded=await page.locator('.map-node').count();
+  if(expanded<=collapsed)throw Error('Expand failed');
+  await page.locator('#collapse').click();
+  if(await page.locator('.map-node').count()!==collapsed)throw Error('Collapse failed');
+  await page.locator('#search').fill('CUDA');
+  const hits=await page.locator('.search-result').count();
+  if(hits<1)throw Error('Search failed');
+  await page.locator('.search-result').first().click();
+  await page.locator('#search').fill('');
+  const download=page.waitForEvent('download');
+  await page.locator('#save').click();
+  const file=await download;
+  await file.saveAs(resolve(base,'docs',stem+'-硬件示例.svg'));
+  if(!readFileSync(resolve(base,'docs',stem+'-硬件示例.svg'),'utf8').includes('<svg'))throw Error('SVG invalid');
+  await page.setViewportSize({width:390,height:844});
+  if(await page.evaluate(()=>document.documentElement.scrollWidth>window.innerWidth+2))throw Error('Mobile page overflow');
+  await page.emulateMedia({media:'print'});
+  if(!(await page.locator('.print-only').isVisible()))throw Error('Print outline hidden');
+  if(errors.length)throw Error(errors.join('\n'));
+  console.log(JSON.stringify({overview:10,hardwareCollapsed:collapsed,hardwareExpanded:expanded,searchHits:hits,svgDownload:true,mobileLayout:true,printOutline:true,browserErrors:errors}));
+}finally{await browser.close();}

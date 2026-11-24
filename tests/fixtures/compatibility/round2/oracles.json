@@ -1,0 +1,6422 @@
+[
+  {
+    "id": "echigo-jishi",
+    "part": "P1",
+    "voice": "1",
+    "tonic": "C",
+    "mode": "major",
+    "keyFifths": 0,
+    "time": "2/4",
+    "evidence": "original-pdf-and-direct-xml",
+    "measures": [
+      {
+        "number": "1",
+        "implicit": false,
+        "duration": "2",
+        "events": [
+          {
+            "pitch": "A4",
+            "onset": "0",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              6,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "A4",
+            "onset": "1/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              6,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "B4",
+            "onset": "1",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              7,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "A4",
+            "onset": "3/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              6,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          }
+        ]
+      },
+      {
+        "number": "2",
+        "implicit": false,
+        "duration": "2",
+        "events": [
+          {
+            "pitch": "B4",
+            "onset": "0",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              7,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "A4",
+            "onset": "1/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              6,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "B4",
+            "onset": "1",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              7,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "C5",
+            "onset": "3/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          }
+        ]
+      },
+      {
+        "number": "3",
+        "implicit": false,
+        "duration": "2",
+        "events": [
+          {
+            "pitch": "E5",
+            "onset": "0",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              3,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "C5",
+            "onset": "1/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "B4",
+            "onset": "1",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              7,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "A4",
+            "onset": "3/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              6,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          }
+        ]
+      },
+      {
+        "number": "4",
+        "implicit": false,
+        "duration": "2",
+        "events": [
+          {
+            "pitch": "F4",
+            "onset": "0",
+            "duration": "3/2",
+            "type": "quarter",
+            "dots": 1,
+            "jianpu": [
+              4,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          },
+          {
+            "pitch": "R",
+            "onset": "3/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          }
+        ]
+      },
+      {
+        "number": "5",
+        "implicit": false,
+        "duration": "2",
+        "events": [
+          {
+            "pitch": "F4",
+            "onset": "0",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              4,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "A4",
+            "onset": "1/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              6,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "B4",
+            "onset": "1",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              7,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "A4",
+            "onset": "3/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              6,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          }
+        ]
+      },
+      {
+        "number": "6",
+        "implicit": false,
+        "duration": "2",
+        "events": [
+          {
+            "pitch": "F4",
+            "onset": "0",
+            "duration": "3/2",
+            "type": "quarter",
+            "dots": 1,
+            "jianpu": [
+              4,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          },
+          {
+            "pitch": "E4",
+            "onset": "3/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              3,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          }
+        ]
+      },
+      {
+        "number": "7",
+        "implicit": false,
+        "duration": "2",
+        "events": [
+          {
+            "pitch": "F4",
+            "onset": "0",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              4,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "A4",
+            "onset": "1/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              6,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "F4",
+            "onset": "1",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              4,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "E4",
+            "onset": "3/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              3,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          }
+        ]
+      },
+      {
+        "number": "8",
+        "implicit": false,
+        "duration": "2",
+        "events": [
+          {
+            "pitch": "D4",
+            "onset": "0",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              2,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "D4",
+            "onset": "1/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              2,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "D4",
+            "onset": "1",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              2,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "E4",
+            "onset": "3/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              3,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          }
+        ]
+      },
+      {
+        "number": "9",
+        "implicit": false,
+        "duration": "2",
+        "events": [
+          {
+            "pitch": "F4",
+            "onset": "0",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              4,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "E4",
+            "onset": "1/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              3,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "B3",
+            "onset": "1",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              7,
+              0,
+              -1
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "D4",
+            "onset": "3/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              2,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          }
+        ]
+      },
+      {
+        "number": "10",
+        "implicit": false,
+        "duration": "2",
+        "events": [
+          {
+            "pitch": "E4",
+            "onset": "0",
+            "duration": "3/2",
+            "type": "quarter",
+            "dots": 1,
+            "jianpu": [
+              3,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          },
+          {
+            "pitch": "R",
+            "onset": "3/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          }
+        ]
+      },
+      {
+        "number": "11",
+        "implicit": false,
+        "duration": "2",
+        "events": [
+          {
+            "pitch": "D4",
+            "onset": "0",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              2,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "D4",
+            "onset": "1/2",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              2,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          },
+          {
+            "pitch": "E4",
+            "onset": "3/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              3,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          }
+        ]
+      },
+      {
+        "number": "12",
+        "implicit": false,
+        "duration": "2",
+        "events": [
+          {
+            "pitch": "F4",
+            "onset": "0",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              4,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "F4",
+            "onset": "1/2",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              4,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          },
+          {
+            "pitch": "E4",
+            "onset": "3/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              3,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          }
+        ]
+      },
+      {
+        "number": "13",
+        "implicit": false,
+        "duration": "2",
+        "events": [
+          {
+            "pitch": "A4",
+            "onset": "0",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              6,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "A4",
+            "onset": "1/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              6,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "B4",
+            "onset": "1",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              7,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "A4",
+            "onset": "3/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              6,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          }
+        ]
+      },
+      {
+        "number": "14",
+        "implicit": false,
+        "duration": "2",
+        "events": [
+          {
+            "pitch": "B4",
+            "onset": "0",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              7,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          },
+          {
+            "pitch": "C5",
+            "onset": "1",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "E5",
+            "onset": "3/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              3,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          }
+        ]
+      },
+      {
+        "number": "15",
+        "implicit": false,
+        "duration": "2",
+        "events": [
+          {
+            "pitch": "F#5",
+            "onset": "0",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              4,
+              1,
+              1
+            ],
+            "accidental": "sharp",
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "F#5",
+            "onset": "1/2",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              4,
+              1,
+              1
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          },
+          {
+            "pitch": "E5",
+            "onset": "3/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              3,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          }
+        ]
+      },
+      {
+        "number": "16",
+        "implicit": false,
+        "duration": "2",
+        "events": [
+          {
+            "pitch": "C5",
+            "onset": "0",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "C5",
+            "onset": "1/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "C5",
+            "onset": "1",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "E5",
+            "onset": "3/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              3,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          }
+        ]
+      },
+      {
+        "number": "17",
+        "implicit": false,
+        "duration": "2",
+        "events": [
+          {
+            "pitch": "F#5",
+            "onset": "0",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              4,
+              1,
+              1
+            ],
+            "accidental": "sharp",
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "F#5",
+            "onset": "1/2",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              4,
+              1,
+              1
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          },
+          {
+            "pitch": "E5",
+            "onset": "3/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              3,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          }
+        ]
+      },
+      {
+        "number": "18",
+        "implicit": false,
+        "duration": "2",
+        "events": [
+          {
+            "pitch": "C5",
+            "onset": "0",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "E5",
+            "onset": "1/2",
+            "duration": "1/4",
+            "type": "16th",
+            "dots": 0,
+            "jianpu": [
+              3,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 2,
+            "extensions": 0
+          },
+          {
+            "pitch": "C5",
+            "onset": "3/4",
+            "duration": "1/4",
+            "type": "16th",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 2,
+            "extensions": 0
+          },
+          {
+            "pitch": "B4",
+            "onset": "1",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              7,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "A4",
+            "onset": "3/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              6,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          }
+        ]
+      },
+      {
+        "number": "19",
+        "implicit": false,
+        "duration": "2",
+        "events": [
+          {
+            "pitch": "B4",
+            "onset": "0",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              7,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "C5",
+            "onset": "1/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "E5",
+            "onset": "1",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              3,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "A4",
+            "onset": "3/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              6,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          }
+        ]
+      },
+      {
+        "number": "20",
+        "implicit": false,
+        "duration": "2",
+        "events": [
+          {
+            "pitch": "C5",
+            "onset": "0",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "B4",
+            "onset": "1/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              7,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "A4",
+            "onset": "1",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              6,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "F4",
+            "onset": "3/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              4,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          }
+        ]
+      },
+      {
+        "number": "21",
+        "implicit": false,
+        "duration": "2",
+        "events": [
+          {
+            "pitch": "E4",
+            "onset": "0",
+            "duration": "3/2",
+            "type": "quarter",
+            "dots": 1,
+            "jianpu": [
+              3,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          },
+          {
+            "pitch": "F4",
+            "onset": "3/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              4,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          }
+        ]
+      },
+      {
+        "number": "22",
+        "implicit": false,
+        "duration": "2",
+        "events": [
+          {
+            "pitch": "A4",
+            "onset": "0",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              6,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "B4",
+            "onset": "1/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              7,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "C5",
+            "onset": "1",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          }
+        ]
+      },
+      {
+        "number": "23",
+        "implicit": false,
+        "duration": "2",
+        "events": [
+          {
+            "pitch": "E5",
+            "onset": "0",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              3,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          },
+          {
+            "pitch": "C5",
+            "onset": "1",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "B4",
+            "onset": "3/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              7,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          }
+        ]
+      },
+      {
+        "number": "24",
+        "implicit": false,
+        "duration": "2",
+        "events": [
+          {
+            "pitch": "A4",
+            "onset": "0",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              6,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          },
+          {
+            "pitch": "A4",
+            "onset": "1",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              6,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "F4",
+            "onset": "3/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              4,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          }
+        ]
+      },
+      {
+        "number": "25",
+        "implicit": false,
+        "duration": "2",
+        "events": [
+          {
+            "pitch": "A4",
+            "onset": "0",
+            "duration": "3/2",
+            "type": "quarter",
+            "dots": 1,
+            "jianpu": [
+              6,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          },
+          {
+            "pitch": "B4",
+            "onset": "3/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              7,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          }
+        ]
+      },
+      {
+        "number": "26",
+        "implicit": false,
+        "duration": "2",
+        "events": [
+          {
+            "pitch": "C5",
+            "onset": "0",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "B4",
+            "onset": "1/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              7,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "A4",
+            "onset": "1",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              6,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "F4",
+            "onset": "3/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              4,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          }
+        ]
+      },
+      {
+        "number": "27",
+        "implicit": false,
+        "duration": "2",
+        "events": [
+          {
+            "pitch": "E4",
+            "onset": "0",
+            "duration": "3/2",
+            "type": "quarter",
+            "dots": 1,
+            "jianpu": [
+              3,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          },
+          {
+            "pitch": "E4",
+            "onset": "3/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              3,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          }
+        ]
+      },
+      {
+        "number": "28",
+        "implicit": false,
+        "duration": "2",
+        "events": [
+          {
+            "pitch": "B4",
+            "onset": "0",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              7,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "C5",
+            "onset": "1/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "C5",
+            "onset": "1",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "B4",
+            "onset": "3/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              7,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          }
+        ]
+      },
+      {
+        "number": "29",
+        "implicit": false,
+        "duration": "2",
+        "events": [
+          {
+            "pitch": "C5",
+            "onset": "0",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "E5",
+            "onset": "1/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              3,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "C5",
+            "onset": "1",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "B4",
+            "onset": "3/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              7,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          }
+        ]
+      },
+      {
+        "number": "30",
+        "implicit": false,
+        "duration": "2",
+        "events": [
+          {
+            "pitch": "A4",
+            "onset": "0",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              6,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "B4",
+            "onset": "1/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              7,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "C5",
+            "onset": "1",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "A4",
+            "onset": "3/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              6,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          }
+        ]
+      },
+      {
+        "number": "31",
+        "implicit": false,
+        "duration": "2",
+        "events": [
+          {
+            "pitch": "F4",
+            "onset": "0",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              4,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "A4",
+            "onset": "1/2",
+            "duration": "1/4",
+            "type": "16th",
+            "dots": 0,
+            "jianpu": [
+              6,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 2,
+            "extensions": 0
+          },
+          {
+            "pitch": "F4",
+            "onset": "3/4",
+            "duration": "1/4",
+            "type": "16th",
+            "dots": 0,
+            "jianpu": [
+              4,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 2,
+            "extensions": 0
+          },
+          {
+            "pitch": "E4",
+            "onset": "1",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              3,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "D4",
+            "onset": "3/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              2,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          }
+        ]
+      },
+      {
+        "number": "32",
+        "implicit": false,
+        "duration": "2",
+        "events": [
+          {
+            "pitch": "E4",
+            "onset": "0",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              3,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "F4",
+            "onset": "1/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              4,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "A4",
+            "onset": "1",
+            "duration": "1/4",
+            "type": "16th",
+            "dots": 0,
+            "jianpu": [
+              6,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 2,
+            "extensions": 0
+          },
+          {
+            "pitch": "A4",
+            "onset": "5/4",
+            "duration": "1/4",
+            "type": "16th",
+            "dots": 0,
+            "jianpu": [
+              6,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 2,
+            "extensions": 0
+          },
+          {
+            "pitch": "A4",
+            "onset": "3/2",
+            "duration": "1/4",
+            "type": "16th",
+            "dots": 0,
+            "jianpu": [
+              6,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 2,
+            "extensions": 0
+          },
+          {
+            "pitch": "A4",
+            "onset": "7/4",
+            "duration": "1/4",
+            "type": "16th",
+            "dots": 0,
+            "jianpu": [
+              6,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 2,
+            "extensions": 0
+          }
+        ]
+      },
+      {
+        "number": "33",
+        "implicit": false,
+        "duration": "2",
+        "events": [
+          {
+            "pitch": "B4",
+            "onset": "0",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              7,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "B4",
+            "onset": "1/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              7,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "C5",
+            "onset": "1",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "C5",
+            "onset": "3/2",
+            "duration": "1/4",
+            "type": "16th",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 2,
+            "extensions": 0
+          },
+          {
+            "pitch": "C5",
+            "onset": "7/4",
+            "duration": "1/4",
+            "type": "16th",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 2,
+            "extensions": 0
+          }
+        ]
+      },
+      {
+        "number": "34",
+        "implicit": false,
+        "duration": "2",
+        "events": [
+          {
+            "pitch": "B4",
+            "onset": "0",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              7,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "C5",
+            "onset": "1/2",
+            "duration": "1/4",
+            "type": "16th",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 2,
+            "extensions": 0
+          },
+          {
+            "pitch": "B4",
+            "onset": "3/4",
+            "duration": "1/4",
+            "type": "16th",
+            "dots": 0,
+            "jianpu": [
+              7,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 2,
+            "extensions": 0
+          },
+          {
+            "pitch": "A4",
+            "onset": "1",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              6,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "B4",
+            "onset": "3/2",
+            "duration": "1/4",
+            "type": "16th",
+            "dots": 0,
+            "jianpu": [
+              7,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 2,
+            "extensions": 0
+          },
+          {
+            "pitch": "A4",
+            "onset": "7/4",
+            "duration": "1/4",
+            "type": "16th",
+            "dots": 0,
+            "jianpu": [
+              6,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 2,
+            "extensions": 0
+          }
+        ]
+      },
+      {
+        "number": "35",
+        "implicit": false,
+        "duration": "2",
+        "events": [
+          {
+            "pitch": "F4",
+            "onset": "0",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              4,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "E4",
+            "onset": "1/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              3,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "D4",
+            "onset": "1",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              2,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "D4",
+            "onset": "3/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              2,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          }
+        ]
+      },
+      {
+        "number": "36",
+        "implicit": false,
+        "duration": "2",
+        "events": [
+          {
+            "pitch": "R",
+            "onset": "0",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "E4",
+            "onset": "1/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              3,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "F4",
+            "onset": "1",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              4,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "A4",
+            "onset": "3/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              6,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          }
+        ]
+      },
+      {
+        "number": "37",
+        "implicit": false,
+        "duration": "2",
+        "events": [
+          {
+            "pitch": "F4",
+            "onset": "0",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              4,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "E4",
+            "onset": "1/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              3,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "B3",
+            "onset": "1",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              7,
+              0,
+              -1
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "B3",
+            "onset": "3/2",
+            "duration": "1/4",
+            "type": "16th",
+            "dots": 0,
+            "jianpu": [
+              7,
+              0,
+              -1
+            ],
+            "accidental": null,
+            "underlines": 2,
+            "extensions": 0
+          },
+          {
+            "pitch": "B3",
+            "onset": "7/4",
+            "duration": "1/4",
+            "type": "16th",
+            "dots": 0,
+            "jianpu": [
+              7,
+              0,
+              -1
+            ],
+            "accidental": null,
+            "underlines": 2,
+            "extensions": 0
+          }
+        ]
+      },
+      {
+        "number": "38",
+        "implicit": false,
+        "duration": "2",
+        "events": [
+          {
+            "pitch": "B3",
+            "onset": "0",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              7,
+              0,
+              -1
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "D4",
+            "onset": "1/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              2,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "E4",
+            "onset": "1",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              3,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          }
+        ]
+      },
+      {
+        "number": "39",
+        "implicit": false,
+        "duration": "2",
+        "events": [
+          {
+            "pitch": "R",
+            "onset": "0",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "C5",
+            "onset": "1/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "E5",
+            "onset": "1",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              3,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          }
+        ]
+      },
+      {
+        "number": "40",
+        "implicit": false,
+        "duration": "2",
+        "events": [
+          {
+            "pitch": "C5",
+            "onset": "0",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "B4",
+            "onset": "1/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              7,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "A4",
+            "onset": "1",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              6,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "B4",
+            "onset": "3/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              7,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          }
+        ]
+      },
+      {
+        "number": "41",
+        "implicit": false,
+        "duration": "2",
+        "events": [
+          {
+            "pitch": "C5",
+            "onset": "0",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "A4",
+            "onset": "1/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              6,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "F4",
+            "onset": "1",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              4,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          }
+        ]
+      },
+      {
+        "number": "42",
+        "implicit": false,
+        "duration": "2",
+        "events": [
+          {
+            "pitch": "E4",
+            "onset": "0",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              3,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "D4",
+            "onset": "1/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              2,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "E4",
+            "onset": "1",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              3,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "A4",
+            "onset": "3/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              6,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          }
+        ]
+      },
+      {
+        "number": "43",
+        "implicit": false,
+        "duration": "2",
+        "events": [
+          {
+            "pitch": "F4",
+            "onset": "0",
+            "duration": "3/2",
+            "type": "quarter",
+            "dots": 1,
+            "jianpu": [
+              4,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          },
+          {
+            "pitch": "E4",
+            "onset": "3/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              3,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          }
+        ]
+      },
+      {
+        "number": "44",
+        "implicit": false,
+        "duration": "2",
+        "events": [
+          {
+            "pitch": "F4",
+            "onset": "0",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              4,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "F4",
+            "onset": "1/2",
+            "duration": "1/4",
+            "type": "16th",
+            "dots": 0,
+            "jianpu": [
+              4,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 2,
+            "extensions": 0
+          },
+          {
+            "pitch": "F4",
+            "onset": "3/4",
+            "duration": "1/4",
+            "type": "16th",
+            "dots": 0,
+            "jianpu": [
+              4,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 2,
+            "extensions": 0
+          },
+          {
+            "pitch": "E4",
+            "onset": "1",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              3,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "D4",
+            "onset": "3/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              2,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          }
+        ]
+      },
+      {
+        "number": "45",
+        "implicit": false,
+        "duration": "2",
+        "events": [
+          {
+            "pitch": "D4",
+            "onset": "0",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              2,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "E4",
+            "onset": "1/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              3,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "R",
+            "onset": "1",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "B4",
+            "onset": "3/2",
+            "duration": "3/8",
+            "type": "16th",
+            "dots": 1,
+            "jianpu": [
+              7,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 2,
+            "extensions": 0
+          },
+          {
+            "pitch": "A4",
+            "onset": "15/8",
+            "duration": "1/8",
+            "type": "32nd",
+            "dots": 0,
+            "jianpu": [
+              6,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 3,
+            "extensions": 0
+          }
+        ]
+      },
+      {
+        "number": "46",
+        "implicit": false,
+        "duration": "2",
+        "events": [
+          {
+            "pitch": "F4",
+            "onset": "0",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              4,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          },
+          {
+            "pitch": "F4",
+            "onset": "1",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              4,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          }
+        ]
+      },
+      {
+        "number": "47",
+        "implicit": false,
+        "duration": "2",
+        "events": [
+          {
+            "pitch": "E4",
+            "onset": "0",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              3,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          },
+          {
+            "pitch": "R",
+            "onset": "1",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          }
+        ]
+      }
+    ],
+    "ties": []
+  },
+  {
+    "id": "takai-yama",
+    "part": "P1",
+    "voice": "1",
+    "tonic": "A",
+    "mode": "minor",
+    "keyFifths": 0,
+    "time": "2/4",
+    "evidence": "original-pdf-and-direct-xml",
+    "measures": [
+      {
+        "number": "1",
+        "implicit": false,
+        "duration": "2",
+        "events": [
+          {
+            "pitch": "A4",
+            "onset": "0",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          },
+          {
+            "pitch": "G4",
+            "onset": "1",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              7,
+              0,
+              -1
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          }
+        ]
+      },
+      {
+        "number": "2",
+        "implicit": false,
+        "duration": "2",
+        "events": [
+          {
+            "pitch": "A4",
+            "onset": "0",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          },
+          {
+            "pitch": "G4",
+            "onset": "1",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              7,
+              0,
+              -1
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "E4",
+            "onset": "3/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              5,
+              0,
+              -1
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          }
+        ]
+      },
+      {
+        "number": "3",
+        "implicit": false,
+        "duration": "2",
+        "events": [
+          {
+            "pitch": "D4",
+            "onset": "0",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              4,
+              0,
+              -1
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          },
+          {
+            "pitch": "E4",
+            "onset": "1",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              5,
+              0,
+              -1
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "G4",
+            "onset": "3/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              7,
+              0,
+              -1
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          }
+        ]
+      },
+      {
+        "number": "4",
+        "implicit": false,
+        "duration": "2",
+        "events": [
+          {
+            "pitch": "A4",
+            "onset": "0",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          },
+          {
+            "pitch": "A4",
+            "onset": "1",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "C5",
+            "onset": "3/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              3,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          }
+        ]
+      },
+      {
+        "number": "5",
+        "implicit": false,
+        "duration": "2",
+        "events": [
+          {
+            "pitch": "A4",
+            "onset": "0",
+            "duration": "3/2",
+            "type": "quarter",
+            "dots": 1,
+            "jianpu": [
+              1,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          },
+          {
+            "pitch": "G4",
+            "onset": "3/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              7,
+              0,
+              -1
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          }
+        ]
+      },
+      {
+        "number": "6",
+        "implicit": false,
+        "duration": "2",
+        "events": [
+          {
+            "pitch": "A4",
+            "onset": "0",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "G4",
+            "onset": "1/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              7,
+              0,
+              -1
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "E4",
+            "onset": "1",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              5,
+              0,
+              -1
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "G4",
+            "onset": "3/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              7,
+              0,
+              -1
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          }
+        ]
+      },
+      {
+        "number": "7",
+        "implicit": false,
+        "duration": "2",
+        "events": [
+          {
+            "pitch": "A4",
+            "onset": "0",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          },
+          {
+            "pitch": "R",
+            "onset": "1",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          }
+        ]
+      },
+      {
+        "number": "8",
+        "implicit": false,
+        "duration": "2",
+        "events": [
+          {
+            "pitch": "A4",
+            "onset": "0",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          },
+          {
+            "pitch": "G4",
+            "onset": "1",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              7,
+              0,
+              -1
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "G4",
+            "onset": "3/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              7,
+              0,
+              -1
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          }
+        ]
+      },
+      {
+        "number": "9",
+        "implicit": false,
+        "duration": "2",
+        "events": [
+          {
+            "pitch": "A4",
+            "onset": "0",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          },
+          {
+            "pitch": "G4",
+            "onset": "1",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              7,
+              0,
+              -1
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "E4",
+            "onset": "3/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              5,
+              0,
+              -1
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          }
+        ]
+      },
+      {
+        "number": "10",
+        "implicit": false,
+        "duration": "2",
+        "events": [
+          {
+            "pitch": "D4",
+            "onset": "0",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              4,
+              0,
+              -1
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          },
+          {
+            "pitch": "E4",
+            "onset": "1",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              5,
+              0,
+              -1
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "G4",
+            "onset": "3/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              7,
+              0,
+              -1
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          }
+        ]
+      },
+      {
+        "number": "11",
+        "implicit": false,
+        "duration": "2",
+        "events": [
+          {
+            "pitch": "A4",
+            "onset": "0",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          },
+          {
+            "pitch": "C5",
+            "onset": "1",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              3,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "A4",
+            "onset": "3/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          }
+        ]
+      },
+      {
+        "number": "12",
+        "implicit": false,
+        "duration": "2",
+        "events": [
+          {
+            "pitch": "G4",
+            "onset": "0",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              7,
+              0,
+              -1
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          },
+          {
+            "pitch": "E4",
+            "onset": "1",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              5,
+              0,
+              -1
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "E4",
+            "onset": "3/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              5,
+              0,
+              -1
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          }
+        ]
+      },
+      {
+        "number": "13",
+        "implicit": false,
+        "duration": "2",
+        "events": [
+          {
+            "pitch": "D4",
+            "onset": "0",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              4,
+              0,
+              -1
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          },
+          {
+            "pitch": "E4",
+            "onset": "1",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              5,
+              0,
+              -1
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "E4",
+            "onset": "3/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              5,
+              0,
+              -1
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          }
+        ]
+      },
+      {
+        "number": "14",
+        "implicit": false,
+        "duration": "2",
+        "events": [
+          {
+            "pitch": "D4",
+            "onset": "0",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              4,
+              0,
+              -1
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          },
+          {
+            "pitch": "C4",
+            "onset": "1",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              3,
+              0,
+              -1
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          }
+        ]
+      },
+      {
+        "number": "15",
+        "implicit": false,
+        "duration": "2",
+        "events": [
+          {
+            "pitch": "D4",
+            "onset": "0",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              4,
+              0,
+              -1
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          },
+          {
+            "pitch": "E4",
+            "onset": "1",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              5,
+              0,
+              -1
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "E4",
+            "onset": "3/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              5,
+              0,
+              -1
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          }
+        ]
+      },
+      {
+        "number": "16",
+        "implicit": false,
+        "duration": "2",
+        "events": [
+          {
+            "pitch": "D4",
+            "onset": "0",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              4,
+              0,
+              -1
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          },
+          {
+            "pitch": "C4",
+            "onset": "1",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              3,
+              0,
+              -1
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          }
+        ]
+      },
+      {
+        "number": "17",
+        "implicit": false,
+        "duration": "2",
+        "events": [
+          {
+            "pitch": "D4",
+            "onset": "0",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              4,
+              0,
+              -1
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          },
+          {
+            "pitch": "R",
+            "onset": "1",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          }
+        ]
+      }
+    ],
+    "ties": []
+  },
+  {
+    "id": "sakura-koto",
+    "part": "P1",
+    "voice": "1",
+    "tonic": "D",
+    "mode": "minor",
+    "keyFifths": -1,
+    "time": "4/4",
+    "evidence": "original-pdf-and-direct-xml",
+    "measures": [
+      {
+        "number": "1",
+        "implicit": false,
+        "duration": "4",
+        "events": [
+          {
+            "pitch": "D5",
+            "onset": "0",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          },
+          {
+            "pitch": "D5",
+            "onset": "1",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          },
+          {
+            "pitch": "E5",
+            "onset": "2",
+            "duration": "2",
+            "type": "half",
+            "dots": 0,
+            "jianpu": [
+              2,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 1
+          }
+        ]
+      },
+      {
+        "number": "2",
+        "implicit": false,
+        "duration": "4",
+        "events": [
+          {
+            "pitch": "D5",
+            "onset": "0",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          },
+          {
+            "pitch": "D5",
+            "onset": "1",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          },
+          {
+            "pitch": "E5",
+            "onset": "2",
+            "duration": "2",
+            "type": "half",
+            "dots": 0,
+            "jianpu": [
+              2,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 1
+          }
+        ]
+      },
+      {
+        "number": "3",
+        "implicit": false,
+        "duration": "4",
+        "events": [
+          {
+            "pitch": "D5",
+            "onset": "0",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          },
+          {
+            "pitch": "E5",
+            "onset": "1",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              2,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          },
+          {
+            "pitch": "F5",
+            "onset": "2",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              3,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          },
+          {
+            "pitch": "E5",
+            "onset": "3",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              2,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          }
+        ]
+      },
+      {
+        "number": "4",
+        "implicit": false,
+        "duration": "4",
+        "events": [
+          {
+            "pitch": "D5",
+            "onset": "0",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          },
+          {
+            "pitch": "E5",
+            "onset": "1",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              2,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "D5",
+            "onset": "3/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "Bb4",
+            "onset": "2",
+            "duration": "2",
+            "type": "half",
+            "dots": 0,
+            "jianpu": [
+              6,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 1
+          }
+        ]
+      },
+      {
+        "number": "5",
+        "implicit": false,
+        "duration": "4",
+        "events": [
+          {
+            "pitch": "A4",
+            "onset": "0",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              5,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          },
+          {
+            "pitch": "F4",
+            "onset": "1",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              3,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          },
+          {
+            "pitch": "A4",
+            "onset": "2",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              5,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          },
+          {
+            "pitch": "Bb4",
+            "onset": "3",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              6,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          }
+        ]
+      },
+      {
+        "number": "6",
+        "implicit": false,
+        "duration": "4",
+        "events": [
+          {
+            "pitch": "A4",
+            "onset": "0",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              5,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          },
+          {
+            "pitch": "A4",
+            "onset": "1",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              5,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "F4",
+            "onset": "3/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              3,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "E4",
+            "onset": "2",
+            "duration": "2",
+            "type": "half",
+            "dots": 0,
+            "jianpu": [
+              2,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 1
+          }
+        ]
+      },
+      {
+        "number": "7",
+        "implicit": false,
+        "duration": "4",
+        "events": [
+          {
+            "pitch": "D5",
+            "onset": "0",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          },
+          {
+            "pitch": "E5",
+            "onset": "1",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              2,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          },
+          {
+            "pitch": "F5",
+            "onset": "2",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              3,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          },
+          {
+            "pitch": "E5",
+            "onset": "3",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              2,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          }
+        ]
+      },
+      {
+        "number": "8",
+        "implicit": false,
+        "duration": "4",
+        "events": [
+          {
+            "pitch": "D5",
+            "onset": "0",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          },
+          {
+            "pitch": "E5",
+            "onset": "1",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              2,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "D5",
+            "onset": "3/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "Bb4",
+            "onset": "2",
+            "duration": "2",
+            "type": "half",
+            "dots": 0,
+            "jianpu": [
+              6,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 1
+          }
+        ]
+      },
+      {
+        "number": "9",
+        "implicit": false,
+        "duration": "4",
+        "events": [
+          {
+            "pitch": "A4",
+            "onset": "0",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              5,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          },
+          {
+            "pitch": "F4",
+            "onset": "1",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              3,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          },
+          {
+            "pitch": "A4",
+            "onset": "2",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              5,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          },
+          {
+            "pitch": "Bb4",
+            "onset": "3",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              6,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          }
+        ]
+      },
+      {
+        "number": "10",
+        "implicit": false,
+        "duration": "4",
+        "events": [
+          {
+            "pitch": "A4",
+            "onset": "0",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              5,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          },
+          {
+            "pitch": "A4",
+            "onset": "1",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              5,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "F4",
+            "onset": "3/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              3,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "E4",
+            "onset": "2",
+            "duration": "2",
+            "type": "half",
+            "dots": 0,
+            "jianpu": [
+              2,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 1
+          }
+        ]
+      },
+      {
+        "number": "11",
+        "implicit": false,
+        "duration": "4",
+        "events": [
+          {
+            "pitch": "D5",
+            "onset": "0",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          },
+          {
+            "pitch": "D5",
+            "onset": "1",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          },
+          {
+            "pitch": "E5",
+            "onset": "2",
+            "duration": "2",
+            "type": "half",
+            "dots": 0,
+            "jianpu": [
+              2,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 1
+          }
+        ]
+      },
+      {
+        "number": "12",
+        "implicit": false,
+        "duration": "4",
+        "events": [
+          {
+            "pitch": "D5",
+            "onset": "0",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          },
+          {
+            "pitch": "D5",
+            "onset": "1",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          },
+          {
+            "pitch": "E5",
+            "onset": "2",
+            "duration": "2",
+            "type": "half",
+            "dots": 0,
+            "jianpu": [
+              2,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 1
+          }
+        ]
+      },
+      {
+        "number": "13",
+        "implicit": false,
+        "duration": "4",
+        "events": [
+          {
+            "pitch": "G4",
+            "onset": "0",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              4,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          },
+          {
+            "pitch": "A4",
+            "onset": "1",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              5,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          },
+          {
+            "pitch": "Bb4",
+            "onset": "2",
+            "duration": "2",
+            "type": "half",
+            "dots": 0,
+            "jianpu": [
+              6,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 1
+          }
+        ]
+      },
+      {
+        "number": "14",
+        "implicit": false,
+        "duration": "4",
+        "events": [
+          {
+            "pitch": "E5",
+            "onset": "0",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              2,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "D5",
+            "onset": "1/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "Bb4",
+            "onset": "1",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              6,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          },
+          {
+            "pitch": "A4",
+            "onset": "2",
+            "duration": "2",
+            "type": "half",
+            "dots": 0,
+            "jianpu": [
+              5,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 1
+          }
+        ]
+      }
+    ],
+    "ties": []
+  },
+  {
+    "id": "suiryo-bushi",
+    "part": "P1",
+    "voice": "1",
+    "tonic": "C",
+    "mode": "major",
+    "keyFifths": 0,
+    "time": "2/4",
+    "evidence": "original-pdf-and-direct-xml",
+    "measures": [
+      {
+        "number": "0",
+        "implicit": true,
+        "duration": "1",
+        "events": [
+          {
+            "pitch": "E5",
+            "onset": "0",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              3,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "E5",
+            "onset": "1/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              3,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          }
+        ]
+      },
+      {
+        "number": "1",
+        "implicit": false,
+        "duration": "2",
+        "events": [
+          {
+            "pitch": "D5",
+            "onset": "0",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              2,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          },
+          {
+            "pitch": "C5",
+            "onset": "1",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          }
+        ]
+      },
+      {
+        "number": "2",
+        "implicit": false,
+        "duration": "2",
+        "events": [
+          {
+            "pitch": "D5",
+            "onset": "0",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              2,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          },
+          {
+            "pitch": "D5",
+            "onset": "1",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              2,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          }
+        ]
+      },
+      {
+        "number": "3",
+        "implicit": false,
+        "duration": "2",
+        "events": [
+          {
+            "pitch": "D5",
+            "onset": "0",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              2,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          },
+          {
+            "pitch": "R",
+            "onset": "1",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "C5",
+            "onset": "3/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          }
+        ]
+      },
+      {
+        "number": "4",
+        "implicit": false,
+        "duration": "2",
+        "events": [
+          {
+            "pitch": "D5",
+            "onset": "0",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              2,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          },
+          {
+            "pitch": "C5",
+            "onset": "1",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          }
+        ]
+      },
+      {
+        "number": "5",
+        "implicit": false,
+        "duration": "2",
+        "events": [
+          {
+            "pitch": "A4",
+            "onset": "0",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              6,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          },
+          {
+            "pitch": "G4",
+            "onset": "1",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              5,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          }
+        ]
+      },
+      {
+        "number": "6",
+        "implicit": false,
+        "duration": "2",
+        "events": [
+          {
+            "pitch": "A4",
+            "onset": "0",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              6,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "C5",
+            "onset": "1/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "D5",
+            "onset": "1",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              2,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          }
+        ]
+      },
+      {
+        "number": "7",
+        "implicit": false,
+        "duration": "2",
+        "events": [
+          {
+            "pitch": "D5",
+            "onset": "0",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              2,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          },
+          {
+            "pitch": "E5",
+            "onset": "1",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              3,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "E5",
+            "onset": "3/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              3,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          }
+        ]
+      },
+      {
+        "number": "8",
+        "implicit": false,
+        "duration": "2",
+        "events": [
+          {
+            "pitch": "D5",
+            "onset": "0",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              2,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          },
+          {
+            "pitch": "C5",
+            "onset": "1",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          }
+        ]
+      },
+      {
+        "number": "9",
+        "implicit": false,
+        "duration": "2",
+        "events": [
+          {
+            "pitch": "D5",
+            "onset": "0",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              2,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          },
+          {
+            "pitch": "D5",
+            "onset": "1",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              2,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          }
+        ]
+      },
+      {
+        "number": "10",
+        "implicit": false,
+        "duration": "2",
+        "events": [
+          {
+            "pitch": "D5",
+            "onset": "0",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              2,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          },
+          {
+            "pitch": "C5",
+            "onset": "1",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "D5",
+            "onset": "3/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              2,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          }
+        ]
+      },
+      {
+        "number": "11",
+        "implicit": false,
+        "duration": "2",
+        "events": [
+          {
+            "pitch": "E5",
+            "onset": "0",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              3,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          },
+          {
+            "pitch": "D5",
+            "onset": "1",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              2,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "C5",
+            "onset": "3/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          }
+        ]
+      },
+      {
+        "number": "12",
+        "implicit": false,
+        "duration": "2",
+        "events": [
+          {
+            "pitch": "A4",
+            "onset": "0",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              6,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          },
+          {
+            "pitch": "D5",
+            "onset": "1",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              2,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "C5",
+            "onset": "3/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          }
+        ]
+      },
+      {
+        "number": "13",
+        "implicit": false,
+        "duration": "2",
+        "events": [
+          {
+            "pitch": "A4",
+            "onset": "0",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              6,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          },
+          {
+            "pitch": "C5",
+            "onset": "1",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "D5",
+            "onset": "3/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              2,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          }
+        ]
+      },
+      {
+        "number": "14",
+        "implicit": false,
+        "duration": "2",
+        "events": [
+          {
+            "pitch": "G4",
+            "onset": "0",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              5,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "G4",
+            "onset": "1/2",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              5,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          },
+          {
+            "pitch": "E4",
+            "onset": "3/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              3,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          }
+        ]
+      },
+      {
+        "number": "15",
+        "implicit": false,
+        "duration": "2",
+        "events": [
+          {
+            "pitch": "D4",
+            "onset": "0",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              2,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          },
+          {
+            "pitch": "R",
+            "onset": "1",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "C5",
+            "onset": "3/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          }
+        ]
+      },
+      {
+        "number": "16",
+        "implicit": false,
+        "duration": "2",
+        "events": [
+          {
+            "pitch": "E5",
+            "onset": "0",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              3,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "E5",
+            "onset": "1/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              3,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "D5",
+            "onset": "1",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              2,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "C5",
+            "onset": "3/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          }
+        ]
+      },
+      {
+        "number": "17",
+        "implicit": false,
+        "duration": "2",
+        "events": [
+          {
+            "pitch": "A4",
+            "onset": "0",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              6,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "C5",
+            "onset": "1/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "D5",
+            "onset": "1",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              2,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          }
+        ]
+      },
+      {
+        "number": "18",
+        "implicit": false,
+        "duration": "2",
+        "events": [
+          {
+            "pitch": "D5",
+            "onset": "0",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              2,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          },
+          {
+            "pitch": "R",
+            "onset": "1",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "E4",
+            "onset": "3/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              3,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          }
+        ]
+      },
+      {
+        "number": "19",
+        "implicit": false,
+        "duration": "2",
+        "events": [
+          {
+            "pitch": "G4",
+            "onset": "0",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              5,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          },
+          {
+            "pitch": "E4",
+            "onset": "1",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              3,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "G4",
+            "onset": "3/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              5,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          }
+        ]
+      },
+      {
+        "number": "20",
+        "implicit": false,
+        "duration": "2",
+        "events": [
+          {
+            "pitch": "A4",
+            "onset": "0",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              6,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          },
+          {
+            "pitch": "E5",
+            "onset": "1",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              3,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "C5",
+            "onset": "3/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          }
+        ]
+      },
+      {
+        "number": "21",
+        "implicit": false,
+        "duration": "2",
+        "events": [
+          {
+            "pitch": "D5",
+            "onset": "0",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              2,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "R",
+            "onset": "1/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "C5",
+            "onset": "1",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "D5",
+            "onset": "3/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              2,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          }
+        ]
+      },
+      {
+        "number": "22",
+        "implicit": false,
+        "duration": "2",
+        "events": [
+          {
+            "pitch": "E5",
+            "onset": "0",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              3,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          },
+          {
+            "pitch": "D5",
+            "onset": "1",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              2,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "C5",
+            "onset": "3/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          }
+        ]
+      },
+      {
+        "number": "23",
+        "implicit": false,
+        "duration": "2",
+        "events": [
+          {
+            "pitch": "A4",
+            "onset": "0",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              6,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          },
+          {
+            "pitch": "D5",
+            "onset": "1",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              2,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "C5",
+            "onset": "3/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          }
+        ]
+      },
+      {
+        "number": "24",
+        "implicit": false,
+        "duration": "2",
+        "events": [
+          {
+            "pitch": "A4",
+            "onset": "0",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              6,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          },
+          {
+            "pitch": "C5",
+            "onset": "1",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "D5",
+            "onset": "3/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              2,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          }
+        ]
+      },
+      {
+        "number": "25",
+        "implicit": false,
+        "duration": "2",
+        "events": [
+          {
+            "pitch": "G4",
+            "onset": "0",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              5,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          },
+          {
+            "pitch": "G4",
+            "onset": "1",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              5,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "E4",
+            "onset": "3/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              3,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          }
+        ]
+      },
+      {
+        "number": "26",
+        "implicit": false,
+        "duration": "2",
+        "events": [
+          {
+            "pitch": "D4",
+            "onset": "0",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              2,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          },
+          {
+            "pitch": "R",
+            "onset": "1",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          }
+        ]
+      },
+      {
+        "number": "27",
+        "implicit": false,
+        "duration": "2",
+        "events": [
+          {
+            "pitch": "D4",
+            "onset": "0",
+            "duration": "3/2",
+            "type": "quarter",
+            "dots": 1,
+            "jianpu": [
+              2,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          },
+          {
+            "pitch": "F4",
+            "onset": "3/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              4,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          }
+        ]
+      },
+      {
+        "number": "28",
+        "implicit": false,
+        "duration": "2",
+        "events": [
+          {
+            "pitch": "G4",
+            "onset": "0",
+            "duration": "2",
+            "type": "half",
+            "dots": 0,
+            "jianpu": [
+              5,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 1
+          }
+        ]
+      },
+      {
+        "number": "29",
+        "implicit": false,
+        "duration": "2",
+        "events": [
+          {
+            "pitch": "A4",
+            "onset": "0",
+            "duration": "3/2",
+            "type": "quarter",
+            "dots": 1,
+            "jianpu": [
+              6,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          },
+          {
+            "pitch": "F4",
+            "onset": "3/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              4,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          }
+        ]
+      },
+      {
+        "number": "30",
+        "implicit": false,
+        "duration": "2",
+        "events": [
+          {
+            "pitch": "G4",
+            "onset": "0",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              5,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          },
+          {
+            "pitch": "C5",
+            "onset": "1",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "A4",
+            "onset": "3/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              6,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          }
+        ]
+      },
+      {
+        "number": "31",
+        "implicit": false,
+        "duration": "2",
+        "events": [
+          {
+            "pitch": "C5",
+            "onset": "0",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "D5",
+            "onset": "1/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              2,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "E5",
+            "onset": "1",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              3,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          }
+        ]
+      },
+      {
+        "number": "32",
+        "implicit": false,
+        "duration": "2",
+        "events": [
+          {
+            "pitch": "D5",
+            "onset": "0",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              2,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "C5",
+            "onset": "1/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "A4",
+            "onset": "1",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              6,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          }
+        ]
+      },
+      {
+        "number": "33",
+        "implicit": false,
+        "duration": "2",
+        "events": [
+          {
+            "pitch": "R",
+            "onset": "0",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "A4",
+            "onset": "1/2",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              6,
+              0,
+              0
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          },
+          {
+            "pitch": "C5",
+            "onset": "3/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          }
+        ]
+      },
+      {
+        "number": "34",
+        "implicit": false,
+        "duration": "2",
+        "events": [
+          {
+            "pitch": "D5",
+            "onset": "0",
+            "duration": "2",
+            "type": "half",
+            "dots": 0,
+            "jianpu": [
+              2,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 1
+          }
+        ]
+      },
+      {
+        "number": "35",
+        "implicit": false,
+        "duration": "2",
+        "events": [
+          {
+            "pitch": "D5",
+            "onset": "0",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              2,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          },
+          {
+            "pitch": "E5",
+            "onset": "1",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              3,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "C5",
+            "onset": "3/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          }
+        ]
+      },
+      {
+        "number": "36",
+        "implicit": false,
+        "duration": "2",
+        "events": [
+          {
+            "pitch": "D5",
+            "onset": "0",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              2,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          },
+          {
+            "pitch": "E5",
+            "onset": "1",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              3,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          },
+          {
+            "pitch": "E5",
+            "onset": "3/2",
+            "duration": "1/2",
+            "type": "eighth",
+            "dots": 0,
+            "jianpu": [
+              3,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 1,
+            "extensions": 0
+          }
+        ]
+      },
+      {
+        "number": "37",
+        "implicit": false,
+        "duration": "2",
+        "events": [
+          {
+            "pitch": "D5",
+            "onset": "0",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              2,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          },
+          {
+            "pitch": "C5",
+            "onset": "1",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              1,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          }
+        ]
+      },
+      {
+        "number": "38",
+        "implicit": false,
+        "duration": "2",
+        "events": [
+          {
+            "pitch": "D5",
+            "onset": "0",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              2,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          },
+          {
+            "pitch": "D5",
+            "onset": "1",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              2,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          }
+        ]
+      },
+      {
+        "number": "39",
+        "implicit": false,
+        "duration": "2",
+        "events": [
+          {
+            "pitch": "D5",
+            "onset": "0",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": [
+              2,
+              0,
+              1
+            ],
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          },
+          {
+            "pitch": "R",
+            "onset": "1",
+            "duration": "1",
+            "type": "quarter",
+            "dots": 0,
+            "jianpu": null,
+            "accidental": null,
+            "underlines": 0,
+            "extensions": 0
+          }
+        ]
+      }
+    ],
+    "ties": [
+      [
+        2,
+        1,
+        3,
+        0
+      ],
+      [
+        6,
+        2,
+        7,
+        0
+      ],
+      [
+        9,
+        1,
+        10,
+        0
+      ],
+      [
+        17,
+        2,
+        18,
+        0
+      ],
+      [
+        34,
+        0,
+        35,
+        0
+      ],
+      [
+        38,
+        1,
+        39,
+        0
+      ]
+    ]
+  }
+]

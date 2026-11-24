@@ -1,0 +1,312 @@
+[
+  {
+    "id": "musescore-colour",
+    "voice": "1",
+    "parse": "ok",
+    "score": "needs-decision",
+    "manual": "ok",
+    "code": "UNKNOWN_TONALITY",
+    "parseCode": null,
+    "reason": "未声明 mode；测试显式指定 C 大调，产品不自动猜测。"
+  },
+  {
+    "id": "musescore-fermata",
+    "voice": "1",
+    "parse": "ok",
+    "score": "needs-decision",
+    "manual": "ok",
+    "code": "UNKNOWN_TONALITY",
+    "parseCode": null,
+    "reason": "未声明 mode；测试显式指定 C 大调，产品不自动猜测。"
+  },
+  {
+    "id": "musescore-keysignature",
+    "voice": "1",
+    "parse": "unsupported",
+    "score": null,
+    "manual": null,
+    "code": null,
+    "parseCode": "UNSUPPORTED_KEY",
+    "reason": "包含非传统/微分音调号，完整文件拒绝；不截取前半部伪称通过。"
+  },
+  {
+    "id": "musescore-restpositions",
+    "voice": "1",
+    "parse": "ok",
+    "score": "needs-decision",
+    "manual": "unsupported",
+    "code": "UNKNOWN_TONALITY",
+    "parseCode": null,
+    "reason": "先缺调式；显式选择 C 大调后仍因 128 分休止超出范围拒绝。"
+  },
+  {
+    "id": "musescore-timesignatures",
+    "voice": "1",
+    "parse": "ok",
+    "score": "needs-decision",
+    "manual": "ok",
+    "code": "UNKNOWN_TONALITY",
+    "parseCode": null,
+    "reason": "未声明 mode；测试显式指定 C 大调，产品不自动猜测。"
+  },
+  {
+    "id": "musescore-articulation",
+    "voice": "1",
+    "parse": "unsupported",
+    "score": null,
+    "manual": null,
+    "code": null,
+    "parseCode": "UNSUPPORTED_TIE",
+    "reason": "包含 let-ring 图形延音，不是已支持的普通 start/stop 延音。"
+  },
+  {
+    "id": "dorico-colour",
+    "voice": "1",
+    "parse": "ok",
+    "score": "ok",
+    "manual": null,
+    "code": null,
+    "parseCode": null,
+    "reason": "已核对所选 P1/voice 1 的音符/休止语义；未保留排印记号另有 warning。"
+  },
+  {
+    "id": "dorico-fermata",
+    "voice": "1",
+    "parse": "ok",
+    "score": "ok",
+    "manual": null,
+    "code": null,
+    "parseCode": null,
+    "reason": "已核对所选 P1/voice 1 的音符/休止语义；未保留排印记号另有 warning。"
+  },
+  {
+    "id": "dorico-keysignature",
+    "voice": "1",
+    "parse": "unsupported",
+    "score": null,
+    "manual": null,
+    "code": null,
+    "parseCode": "UNSUPPORTED_KEY",
+    "reason": "包含非传统/微分音调号，完整文件拒绝；不截取前半部伪称通过。"
+  },
+  {
+    "id": "dorico-restpositions",
+    "voice": "1",
+    "parse": "ok",
+    "score": "unsupported",
+    "manual": null,
+    "code": "UNSUPPORTED_NOTATED_DURATION",
+    "parseCode": null,
+    "reason": "含 128 分休止，超出 whole–64th 范围。"
+  },
+  {
+    "id": "dorico-timesignatures",
+    "voice": "1",
+    "parse": "ok",
+    "score": "unsupported",
+    "manual": null,
+    "code": "UNSUPPORTED_MEASURE_LENGTH",
+    "parseCode": null,
+    "reason": "末小节 5/12 名义 5/3 拍但实际 5/2 拍；不重写来源时值。"
+  },
+  {
+    "id": "dorico-articulation",
+    "voice": "1",
+    "parse": "ok",
+    "score": "ok",
+    "manual": null,
+    "code": null,
+    "parseCode": null,
+    "reason": "已核对所选 P1/voice 1 的音符/休止语义；未保留排印记号另有 warning。"
+  },
+  {
+    "id": "sibelius-colour",
+    "voice": "1",
+    "parse": "ok",
+    "score": "ok",
+    "manual": null,
+    "code": null,
+    "parseCode": null,
+    "reason": "已核对所选 P1/voice 1 的音符/休止语义；未保留排印记号另有 warning。"
+  },
+  {
+    "id": "sibelius-fermata",
+    "voice": "1",
+    "parse": "ok",
+    "score": "ok",
+    "manual": null,
+    "code": null,
+    "parseCode": null,
+    "reason": "已核对所选 P1/voice 1 的音符/休止语义；未保留排印记号另有 warning。"
+  },
+  {
+    "id": "sibelius-keysignature",
+    "voice": "1",
+    "parse": "ok",
+    "score": "ok",
+    "manual": null,
+    "code": null,
+    "parseCode": null,
+    "reason": "已核对所选 P1/voice 1 的音符/休止语义；未保留排印记号另有 warning。"
+  },
+  {
+    "id": "sibelius-restpositions",
+    "voice": "1",
+    "parse": "ok",
+    "score": "unsupported",
+    "manual": null,
+    "code": "UNSUPPORTED_NOTATED_DURATION",
+    "parseCode": null,
+    "reason": "含 128 分休止，超出 whole–64th 范围。"
+  },
+  {
+    "id": "sibelius-timesignatures",
+    "voice": "1",
+    "parse": "ok",
+    "score": "ok",
+    "manual": null,
+    "code": null,
+    "parseCode": null,
+    "reason": "已核对所选 P1/voice 1 的音符/休止语义；未保留排印记号另有 warning。"
+  },
+  {
+    "id": "sibelius-articulation",
+    "voice": "1",
+    "parse": "ok",
+    "score": "ok",
+    "manual": null,
+    "code": null,
+    "parseCode": null,
+    "reason": "已核对所选 P1/voice 1 的音符/休止语义；未保留排印记号另有 warning。"
+  },
+  {
+    "id": "finale-colour",
+    "voice": "1",
+    "parse": "ok",
+    "score": "ok",
+    "manual": null,
+    "code": null,
+    "parseCode": null,
+    "reason": "已核对所选 P1/voice 1 的音符/休止语义；未保留排印记号另有 warning。"
+  },
+  {
+    "id": "finale-fermata",
+    "voice": "1",
+    "parse": "ok",
+    "score": "ok",
+    "manual": null,
+    "code": null,
+    "parseCode": null,
+    "reason": "已核对所选 P1/voice 1 的音符/休止语义；未保留排印记号另有 warning。"
+  },
+  {
+    "id": "finale-keysignature",
+    "voice": "1",
+    "parse": "ok",
+    "score": "ok",
+    "manual": null,
+    "code": null,
+    "parseCode": null,
+    "reason": "已核对所选 P1/voice 1 的音符/休止语义；未保留排印记号另有 warning。"
+  },
+  {
+    "id": "finale-restpositions",
+    "voice": "1",
+    "parse": "ok",
+    "score": "unsupported",
+    "manual": null,
+    "code": "UNSUPPORTED_NOTATED_DURATION",
+    "parseCode": null,
+    "reason": "含 128 分休止，超出 whole–64th 范围。"
+  },
+  {
+    "id": "finale-timesignatures",
+    "voice": "1",
+    "parse": "unsupported",
+    "score": null,
+    "manual": null,
+    "code": null,
+    "parseCode": "UNSUPPORTED_BEATS",
+    "reason": "第 6 小节 3.5/8；不取整，不声明文件损坏。"
+  },
+  {
+    "id": "finale-articulation",
+    "voice": "1",
+    "parse": "ok",
+    "score": "ok",
+    "manual": null,
+    "code": null,
+    "parseCode": null,
+    "reason": "已核对所选 P1/voice 1 的音符/休止语义；未保留排印记号另有 warning。"
+  },
+  {
+    "id": "03d-Rhythm-DottedDurations-Factors",
+    "voice": "1",
+    "parse": "ok",
+    "score": "unsupported",
+    "manual": null,
+    "code": "UNSUPPORTED_MEASURE_LENGTH",
+    "parseCode": null,
+    "reason": "来源说明明确含欠拍普通小节；仅保留原始时间轴，不补齐。"
+  },
+  {
+    "id": "13e-KeySignatures-MidMeasure-Change",
+    "voice": "1",
+    "parse": "ok",
+    "score": "needs-decision",
+    "manual": "ok",
+    "code": "UNKNOWN_TONALITY",
+    "parseCode": null,
+    "reason": "四次调号均无 mode；人工指定全曲 C 大调只验证固定解释及时间/调号保存。"
+  },
+  {
+    "id": "33b-Spanners-Tie",
+    "voice": "1",
+    "parse": "ok",
+    "score": "needs-decision",
+    "manual": "ok",
+    "code": "UNKNOWN_TONALITY",
+    "parseCode": null,
+    "reason": "缺 mode；显式 C 大调后核对两个 F4 全音符及跨小节 tie。"
+  },
+  {
+    "id": "42a-MultiVoice-TwoVoicesOnStaff-Lyrics",
+    "voice": "1",
+    "parse": "ok",
+    "score": "ok",
+    "manual": null,
+    "code": null,
+    "parseCode": null,
+    "reason": "两声部独立核对；voice 1 最后整小节休止省略 type。"
+  },
+  {
+    "id": "42a-MultiVoice-TwoVoicesOnStaff-Lyrics",
+    "voice": "2",
+    "parse": "ok",
+    "score": "ok",
+    "manual": null,
+    "code": null,
+    "parseCode": null,
+    "reason": "voice 2 第 3 小节无事件，不能拼入 voice 1 的休止。"
+  },
+  {
+    "id": "46d-PickupMeasure-ImplicitMeasures",
+    "voice": "1",
+    "parse": "ok",
+    "score": "unsupported",
+    "manual": null,
+    "code": "UNSUPPORTED_MEASURE_LENGTH",
+    "parseCode": null,
+    "reason": "真实弱起被正确解析，但后续未标 implicit 的不完整小节不在转换范围。"
+  },
+  {
+    "id": "90a-Compressed-MusicXML",
+    "voice": "1",
+    "parse": "ok",
+    "score": "ok",
+    "manual": null,
+    "code": null,
+    "parseCode": null,
+    "reason": "社区人工原始 MXL，内含 PDF；A 大调四个 C#4 四分音符。"
+  }
+]

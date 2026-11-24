@@ -1,0 +1,324 @@
+{
+  "schema": 1,
+  "independentPieces": 3,
+  "imageSamples": 9,
+  "allSynthetic": true,
+  "realScans": 0,
+  "realPhotos": 0,
+  "limitations": "Derivatives are not independent compositions. No acquired scan or camera photo; cannot establish real-world robustness. Original fixture license MIT, not tuplets CC0. No external score/image URL because sources are local originals.",
+  "samples": [
+    {
+      "id": "c-major-clean",
+      "piece": "c-major",
+      "synthetic": true,
+      "inputType": "clean",
+      "path": "tests/fixtures/omr/c-major-clean.png",
+      "sha256": "1308cfc15b8fa3090e472866cc1b90282ba05bc376c7ff17ba408071d76f39b2",
+      "dimensions": [
+        3100,
+        838
+      ],
+      "pages": 1,
+      "page": 1,
+      "source": "tests/fixtures/musicxml/c-major.musicxml",
+      "sourceURL": null,
+      "sourceOrigin": "Original project Phase0 fixture; tests/fixtures/musicxml/README.md",
+      "license": "MIT (root LICENSE); no CC0 assertion",
+      "sourceSha256": "79a51b8ac8884bbf654c030e89fd66674c4021170db0bc65137ba932c82e0ea0",
+      "expected": "tests/fixtures/omr/c-major-expected.json",
+      "part": "P1",
+      "voice": "1",
+      "transformation": {
+        "renderer": "OpenSheetMusicDisplay 2.2.1 SVG via installed Edge; viewport 1600x1000; scale 2; container width1450 padding50"
+      }
+    },
+    {
+      "id": "c-major-synthetic-scan",
+      "piece": "c-major",
+      "synthetic": true,
+      "inputType": "synthetic-scan",
+      "path": "tests/fixtures/omr/c-major-synthetic-scan.jpg",
+      "sha256": "eb8dbf869a4e780929f268927f3fcb96055267b5d85a79156d6ec468989fe05f",
+      "dimensions": [
+        3100,
+        838
+      ],
+      "pages": 1,
+      "page": 1,
+      "source": "tests/fixtures/musicxml/c-major.musicxml",
+      "sourceURL": null,
+      "sourceOrigin": "Original project Phase0 fixture; tests/fixtures/musicxml/README.md",
+      "license": "MIT (root LICENSE); no CC0 assertion",
+      "sourceSha256": "79a51b8ac8884bbf654c030e89fd66674c4021170db0bc65137ba932c82e0ea0",
+      "expected": "tests/fixtures/omr/c-major-expected.json",
+      "part": "P1",
+      "voice": "1",
+      "transformation": {
+        "seed": 81000,
+        "blur": 0.65,
+        "grayGain": 0.88,
+        "grayOffset": 14,
+        "gaussianNoiseSigma": 3,
+        "jpegQuality": 78
+      }
+    },
+    {
+      "id": "c-major-synthetic-photo",
+      "piece": "c-major",
+      "synthetic": true,
+      "inputType": "synthetic-photo",
+      "path": "tests/fixtures/omr/c-major-synthetic-photo.jpg",
+      "sha256": "ac04f07d872b1b031ef8e361934890cca4c85631d20926100a9194e78e2d3f00",
+      "dimensions": [
+        3100,
+        838
+      ],
+      "pages": 1,
+      "page": 1,
+      "source": "tests/fixtures/musicxml/c-major.musicxml",
+      "sourceURL": null,
+      "sourceOrigin": "Original project Phase0 fixture; tests/fixtures/musicxml/README.md",
+      "license": "MIT (root LICENSE); no CC0 assertion",
+      "sourceSha256": "79a51b8ac8884bbf654c030e89fd66674c4021170db0bc65137ba932c82e0ea0",
+      "expected": "tests/fixtures/omr/c-major-expected.json",
+      "part": "P1",
+      "voice": "1",
+      "transformation": {
+        "seed": 81000,
+        "perspectiveOutputToInput": [
+          1.0,
+          0.035,
+          -35,
+          0.008,
+          1.0,
+          -15,
+          2.5e-05,
+          -1.5e-05
+        ],
+        "blur": 0.4,
+        "leftToRightGain": [
+          0.8,
+          0.98
+        ],
+        "jpegQuality": 88
+      }
+    },
+    {
+      "id": "g-major-clean",
+      "piece": "g-major",
+      "synthetic": true,
+      "inputType": "clean",
+      "path": "tests/fixtures/omr/g-major-clean.png",
+      "sha256": "ed1215b800b5f3347d43c8cd21fb928f77e42375d8c636cc3d592a0845010d55",
+      "dimensions": [
+        3100,
+        840
+      ],
+      "pages": 1,
+      "page": 1,
+      "source": "tests/fixtures/musicxml/g-major.musicxml",
+      "sourceURL": null,
+      "sourceOrigin": "Original project Phase0 fixture; tests/fixtures/musicxml/README.md",
+      "license": "MIT (root LICENSE); no CC0 assertion",
+      "sourceSha256": "01c8b47e1d4029b0286bcc828f5a51bfaf0899daf25fef9e913d4f0ce3800367",
+      "expected": "tests/fixtures/omr/g-major-expected.json",
+      "part": "P1",
+      "voice": "1",
+      "transformation": {
+        "renderer": "OpenSheetMusicDisplay 2.2.1 SVG via installed Edge; viewport 1600x1000; scale 2; container width1450 padding50"
+      }
+    },
+    {
+      "id": "g-major-synthetic-scan",
+      "piece": "g-major",
+      "synthetic": true,
+      "inputType": "synthetic-scan",
+      "path": "tests/fixtures/omr/g-major-synthetic-scan.jpg",
+      "sha256": "37e6790b0cae3139fd8833643f4f6af825aedb0f2c339713bca20eeb50a90256",
+      "dimensions": [
+        3100,
+        840
+      ],
+      "pages": 1,
+      "page": 1,
+      "source": "tests/fixtures/musicxml/g-major.musicxml",
+      "sourceURL": null,
+      "sourceOrigin": "Original project Phase0 fixture; tests/fixtures/musicxml/README.md",
+      "license": "MIT (root LICENSE); no CC0 assertion",
+      "sourceSha256": "01c8b47e1d4029b0286bcc828f5a51bfaf0899daf25fef9e913d4f0ce3800367",
+      "expected": "tests/fixtures/omr/g-major-expected.json",
+      "part": "P1",
+      "voice": "1",
+      "transformation": {
+        "seed": 81001,
+        "blur": 0.65,
+        "grayGain": 0.88,
+        "grayOffset": 14,
+        "gaussianNoiseSigma": 3,
+        "jpegQuality": 78
+      }
+    },
+    {
+      "id": "g-major-synthetic-photo",
+      "piece": "g-major",
+      "synthetic": true,
+      "inputType": "synthetic-photo",
+      "path": "tests/fixtures/omr/g-major-synthetic-photo.jpg",
+      "sha256": "a02e5be65dfb9b06cab634360c39860ad35b39c43ec18cf3c3d767d8d8e47869",
+      "dimensions": [
+        3100,
+        840
+      ],
+      "pages": 1,
+      "page": 1,
+      "source": "tests/fixtures/musicxml/g-major.musicxml",
+      "sourceURL": null,
+      "sourceOrigin": "Original project Phase0 fixture; tests/fixtures/musicxml/README.md",
+      "license": "MIT (root LICENSE); no CC0 assertion",
+      "sourceSha256": "01c8b47e1d4029b0286bcc828f5a51bfaf0899daf25fef9e913d4f0ce3800367",
+      "expected": "tests/fixtures/omr/g-major-expected.json",
+      "part": "P1",
+      "voice": "1",
+      "transformation": {
+        "seed": 81001,
+        "perspectiveOutputToInput": [
+          1.0,
+          0.035,
+          -35,
+          0.008,
+          1.0,
+          -15,
+          2.5e-05,
+          -1.5e-05
+        ],
+        "blur": 0.4,
+        "leftToRightGain": [
+          0.8,
+          0.98
+        ],
+        "jpegQuality": 88
+      }
+    },
+    {
+      "id": "basic-rhythm-clean",
+      "piece": "basic-rhythm",
+      "synthetic": true,
+      "inputType": "clean",
+      "path": "tests/fixtures/omr/basic-rhythm-clean.png",
+      "sha256": "cf924f60ce19df019cb55672b947ae689954b909918a37cbbc6d338b215d3167",
+      "dimensions": [
+        3100,
+        846
+      ],
+      "pages": 1,
+      "page": 1,
+      "source": "tests/fixtures/musicxml/basic-rhythm.musicxml",
+      "sourceURL": null,
+      "sourceOrigin": "Original project Phase0 fixture; tests/fixtures/musicxml/README.md",
+      "license": "MIT (root LICENSE); no CC0 assertion",
+      "sourceSha256": "fadbcf9ee475ee79287253b375f3bb1f5bb42079eff8fb1f8c241c367cf4eb1f",
+      "expected": "tests/fixtures/omr/basic-rhythm-expected.json",
+      "part": "P1",
+      "voice": "1",
+      "transformation": {
+        "renderer": "OpenSheetMusicDisplay 2.2.1 SVG via installed Edge; viewport 1600x1000; scale 2; container width1450 padding50"
+      }
+    },
+    {
+      "id": "basic-rhythm-synthetic-scan",
+      "piece": "basic-rhythm",
+      "synthetic": true,
+      "inputType": "synthetic-scan",
+      "path": "tests/fixtures/omr/basic-rhythm-synthetic-scan.jpg",
+      "sha256": "dd4a50fec9b428aa595081be37b5fbb826f6331e22b6a0dedcbcd9003a845a8f",
+      "dimensions": [
+        3100,
+        846
+      ],
+      "pages": 1,
+      "page": 1,
+      "source": "tests/fixtures/musicxml/basic-rhythm.musicxml",
+      "sourceURL": null,
+      "sourceOrigin": "Original project Phase0 fixture; tests/fixtures/musicxml/README.md",
+      "license": "MIT (root LICENSE); no CC0 assertion",
+      "sourceSha256": "fadbcf9ee475ee79287253b375f3bb1f5bb42079eff8fb1f8c241c367cf4eb1f",
+      "expected": "tests/fixtures/omr/basic-rhythm-expected.json",
+      "part": "P1",
+      "voice": "1",
+      "transformation": {
+        "seed": 81002,
+        "blur": 0.65,
+        "grayGain": 0.88,
+        "grayOffset": 14,
+        "gaussianNoiseSigma": 3,
+        "jpegQuality": 78
+      }
+    },
+    {
+      "id": "basic-rhythm-synthetic-photo",
+      "piece": "basic-rhythm",
+      "synthetic": true,
+      "inputType": "synthetic-photo",
+      "path": "tests/fixtures/omr/basic-rhythm-synthetic-photo.jpg",
+      "sha256": "23d36b7f37585bf390ce2136d141c8931174c159104495000eb8251486f7b03d",
+      "dimensions": [
+        3100,
+        846
+      ],
+      "pages": 1,
+      "page": 1,
+      "source": "tests/fixtures/musicxml/basic-rhythm.musicxml",
+      "sourceURL": null,
+      "sourceOrigin": "Original project Phase0 fixture; tests/fixtures/musicxml/README.md",
+      "license": "MIT (root LICENSE); no CC0 assertion",
+      "sourceSha256": "fadbcf9ee475ee79287253b375f3bb1f5bb42079eff8fb1f8c241c367cf4eb1f",
+      "expected": "tests/fixtures/omr/basic-rhythm-expected.json",
+      "part": "P1",
+      "voice": "1",
+      "transformation": {
+        "seed": 81002,
+        "perspectiveOutputToInput": [
+          1.0,
+          0.035,
+          -35,
+          0.008,
+          1.0,
+          -15,
+          2.5e-05,
+          -1.5e-05
+        ],
+        "blur": 0.4,
+        "leftToRightGain": [
+          0.8,
+          0.98
+        ],
+        "jpegQuality": 88
+      }
+    }
+  ],
+  "pdfs": [
+    {
+      "path": "tests/fixtures/omr/c-major-image-only.pdf",
+      "sha256": "852ee35a86a11864bd33494c1cd64a489472a53c7eacf23de5ca1252f202dd4f",
+      "pages": 1,
+      "synthetic": true,
+      "imageOnly": true,
+      "pagePieces": [
+        "c-major"
+      ],
+      "license": "MIT; embedded images rendered from original project fixtures"
+    },
+    {
+      "path": "tests/fixtures/omr/selection-2-pages.pdf",
+      "sha256": "a440c6134010b0d57f5b1bba78c09abf7ea4becbf83e04f4da50c6bf8cb6a83c",
+      "pages": 2,
+      "synthetic": true,
+      "imageOnly": true,
+      "pagePieces": [
+        "c-major",
+        "g-major"
+      ],
+      "license": "MIT; embedded images rendered from original project fixtures"
+    }
+  ]
+}

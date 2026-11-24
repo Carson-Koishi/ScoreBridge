@@ -1,0 +1,1522 @@
+[
+  {
+    "id": "musescore-colour",
+    "file": "originals/musescore-colour.musicxml",
+    "software": [
+      "MuseScore 4.1.1"
+    ],
+    "declaredMusicXmlVersion": "4.0",
+    "format": "XML",
+    "parts": [
+      {
+        "id": "P1",
+        "voices": [
+          "1"
+        ],
+        "observedStaves": [
+          "1"
+        ],
+        "declaredStaves": 1,
+        "measures": 4
+      }
+    ],
+    "keys": [
+      "0/unknown"
+    ],
+    "times": [
+      "4/4"
+    ],
+    "structures": {
+      "note": 14,
+      "rest": 12,
+      "dot": 1,
+      "backup": 0,
+      "forward": 0,
+      "chord": 0,
+      "tie": 0,
+      "tied": 0,
+      "grace": 0,
+      "time-modification": 0,
+      "transpose": 0,
+      "lyric": 0,
+      "key": 1,
+      "articulations": 1,
+      "implicitMeasures": 0
+    },
+    "archiveEntries": []
+  },
+  {
+    "id": "musescore-fermata",
+    "file": "originals/musescore-fermata.musicxml",
+    "software": [
+      "MuseScore 4.1.1"
+    ],
+    "declaredMusicXmlVersion": "4.0",
+    "format": "XML",
+    "parts": [
+      {
+        "id": "P1",
+        "voices": [
+          "1"
+        ],
+        "observedStaves": [
+          "1"
+        ],
+        "declaredStaves": 1,
+        "measures": 29
+      }
+    ],
+    "keys": [
+      "0/unknown"
+    ],
+    "times": [
+      "4/4"
+    ],
+    "structures": {
+      "note": 29,
+      "rest": 15,
+      "dot": 0,
+      "backup": 0,
+      "forward": 0,
+      "chord": 0,
+      "tie": 0,
+      "tied": 0,
+      "grace": 0,
+      "time-modification": 0,
+      "transpose": 0,
+      "lyric": 0,
+      "key": 1,
+      "articulations": 0,
+      "implicitMeasures": 0
+    },
+    "archiveEntries": []
+  },
+  {
+    "id": "musescore-keysignature",
+    "file": "originals/musescore-keysignature.musicxml",
+    "software": [
+      "MuseScore 4.1.0"
+    ],
+    "declaredMusicXmlVersion": "4.0",
+    "format": "XML",
+    "parts": [
+      {
+        "id": "P1",
+        "voices": [
+          "1"
+        ],
+        "observedStaves": [
+          "1"
+        ],
+        "declaredStaves": 1,
+        "measures": 16
+      }
+    ],
+    "keys": [
+      "1/unknown",
+      "2/unknown",
+      "3/unknown",
+      "4/unknown",
+      "5/unknown",
+      "6/unknown",
+      "7/unknown",
+      "-7/unknown",
+      "-6/unknown",
+      "-5/unknown",
+      "-4/unknown",
+      "-3/unknown",
+      "-2/unknown",
+      "-1/unknown",
+      "0/unknown",
+      "nontraditional/unknown"
+    ],
+    "times": [
+      "4/4"
+    ],
+    "structures": {
+      "note": 16,
+      "rest": 16,
+      "dot": 0,
+      "backup": 0,
+      "forward": 0,
+      "chord": 0,
+      "tie": 0,
+      "tied": 0,
+      "grace": 0,
+      "time-modification": 0,
+      "transpose": 0,
+      "lyric": 0,
+      "key": 16,
+      "articulations": 0,
+      "implicitMeasures": 0
+    },
+    "archiveEntries": []
+  },
+  {
+    "id": "musescore-restpositions",
+    "file": "originals/musescore-restpositions.musicxml",
+    "software": [
+      "MuseScore 4.1.1"
+    ],
+    "declaredMusicXmlVersion": "4.0",
+    "format": "XML",
+    "parts": [
+      {
+        "id": "P1",
+        "voices": [
+          "1"
+        ],
+        "observedStaves": [
+          "1"
+        ],
+        "declaredStaves": 1,
+        "measures": 6
+      }
+    ],
+    "keys": [
+      "0/unknown"
+    ],
+    "times": [
+      "4/4",
+      "4/2"
+    ],
+    "structures": {
+      "note": 30,
+      "rest": 30,
+      "dot": 14,
+      "backup": 0,
+      "forward": 0,
+      "chord": 0,
+      "tie": 0,
+      "tied": 0,
+      "grace": 0,
+      "time-modification": 0,
+      "transpose": 0,
+      "lyric": 0,
+      "key": 1,
+      "articulations": 0,
+      "implicitMeasures": 0
+    },
+    "archiveEntries": []
+  },
+  {
+    "id": "musescore-timesignatures",
+    "file": "originals/musescore-timesignatures.musicxml",
+    "software": [
+      "MuseScore 4.1.1"
+    ],
+    "declaredMusicXmlVersion": "4.0",
+    "format": "XML",
+    "parts": [
+      {
+        "id": "P1",
+        "voices": [
+          "1"
+        ],
+        "observedStaves": [
+          "1"
+        ],
+        "declaredStaves": 1,
+        "measures": 23
+      }
+    ],
+    "keys": [
+      "0/unknown"
+    ],
+    "times": [
+      "2/4",
+      "3/4",
+      "4/4",
+      "5/4",
+      "6/4",
+      "3/8",
+      "4/8",
+      "5/8",
+      "6/8",
+      "7/8",
+      "9/8",
+      "12/8",
+      "2/2",
+      "3/2",
+      "4/2",
+      "3+2/8",
+      "4/128",
+      "1024/64",
+      "2048/4"
+    ],
+    "structures": {
+      "note": 23,
+      "rest": 23,
+      "dot": 0,
+      "backup": 0,
+      "forward": 0,
+      "chord": 0,
+      "tie": 0,
+      "tied": 0,
+      "grace": 0,
+      "time-modification": 0,
+      "transpose": 0,
+      "lyric": 0,
+      "key": 1,
+      "articulations": 0,
+      "implicitMeasures": 0
+    },
+    "archiveEntries": []
+  },
+  {
+    "id": "musescore-articulation",
+    "file": "originals/musescore-articulation.musicxml",
+    "software": [
+      "MuseScore 4.1.1"
+    ],
+    "declaredMusicXmlVersion": "4.0",
+    "format": "XML",
+    "parts": [
+      {
+        "id": "P1",
+        "voices": [
+          "1"
+        ],
+        "observedStaves": [
+          "1"
+        ],
+        "declaredStaves": 1,
+        "measures": 18
+      }
+    ],
+    "keys": [
+      "0/unknown"
+    ],
+    "times": [
+      "4/4"
+    ],
+    "structures": {
+      "note": 72,
+      "rest": 0,
+      "dot": 0,
+      "backup": 0,
+      "forward": 0,
+      "chord": 0,
+      "tie": 0,
+      "tied": 2,
+      "grace": 0,
+      "time-modification": 0,
+      "transpose": 0,
+      "lyric": 0,
+      "key": 1,
+      "articulations": 32,
+      "implicitMeasures": 0
+    },
+    "archiveEntries": []
+  },
+  {
+    "id": "dorico-colour",
+    "file": "originals/dorico-colour.xml",
+    "software": [
+      "Dorico 4.3.30.1132"
+    ],
+    "declaredMusicXmlVersion": "3.1",
+    "format": "XML",
+    "parts": [
+      {
+        "id": "P1",
+        "voices": [
+          "1"
+        ],
+        "observedStaves": [
+          "1"
+        ],
+        "declaredStaves": 1,
+        "measures": 4
+      }
+    ],
+    "keys": [
+      "0/major"
+    ],
+    "times": [
+      "4/4"
+    ],
+    "structures": {
+      "note": 13,
+      "rest": 11,
+      "dot": 1,
+      "backup": 0,
+      "forward": 0,
+      "chord": 0,
+      "tie": 0,
+      "tied": 0,
+      "grace": 0,
+      "time-modification": 0,
+      "transpose": 0,
+      "lyric": 0,
+      "key": 1,
+      "articulations": 1,
+      "implicitMeasures": 0
+    },
+    "archiveEntries": []
+  },
+  {
+    "id": "dorico-fermata",
+    "file": "originals/dorico-fermata.xml",
+    "software": [
+      "Dorico 4.3.30.1132"
+    ],
+    "declaredMusicXmlVersion": "3.1",
+    "format": "XML",
+    "parts": [
+      {
+        "id": "P1",
+        "voices": [
+          "1"
+        ],
+        "observedStaves": [
+          "1"
+        ],
+        "declaredStaves": 1,
+        "measures": 32
+      }
+    ],
+    "keys": [
+      "0/major"
+    ],
+    "times": [
+      "4/4"
+    ],
+    "structures": {
+      "note": 32,
+      "rest": 16,
+      "dot": 0,
+      "backup": 0,
+      "forward": 0,
+      "chord": 0,
+      "tie": 0,
+      "tied": 0,
+      "grace": 0,
+      "time-modification": 0,
+      "transpose": 0,
+      "lyric": 0,
+      "key": 1,
+      "articulations": 0,
+      "implicitMeasures": 0
+    },
+    "archiveEntries": []
+  },
+  {
+    "id": "dorico-keysignature",
+    "file": "originals/dorico-keysignature.xml",
+    "software": [
+      "Dorico 4.3.30.1132"
+    ],
+    "declaredMusicXmlVersion": "3.1",
+    "format": "XML",
+    "parts": [
+      {
+        "id": "P1",
+        "voices": [
+          "1"
+        ],
+        "observedStaves": [
+          "1"
+        ],
+        "declaredStaves": 1,
+        "measures": 23
+      }
+    ],
+    "keys": [
+      "1/major",
+      "2/major",
+      "3/major",
+      "4/major",
+      "5/major",
+      "6/major",
+      "7/major",
+      "-1/major",
+      "-2/major",
+      "-3/major",
+      "-4/major",
+      "-5/major",
+      "-6/major",
+      "-7/major",
+      "nontraditional/unknown"
+    ],
+    "times": [
+      "4/4"
+    ],
+    "structures": {
+      "note": 23,
+      "rest": 23,
+      "dot": 0,
+      "backup": 0,
+      "forward": 0,
+      "chord": 0,
+      "tie": 0,
+      "tied": 0,
+      "grace": 0,
+      "time-modification": 0,
+      "transpose": 0,
+      "lyric": 0,
+      "key": 22,
+      "articulations": 0,
+      "implicitMeasures": 0
+    },
+    "archiveEntries": []
+  },
+  {
+    "id": "dorico-restpositions",
+    "file": "originals/dorico-restpositions.xml",
+    "software": [
+      "Dorico 4.3.30.1132"
+    ],
+    "declaredMusicXmlVersion": "3.1",
+    "format": "XML",
+    "parts": [
+      {
+        "id": "P1",
+        "voices": [
+          "1"
+        ],
+        "observedStaves": [
+          "1"
+        ],
+        "declaredStaves": 1,
+        "measures": 6
+      }
+    ],
+    "keys": [
+      "0/major"
+    ],
+    "times": [
+      "4/4",
+      "4/2"
+    ],
+    "structures": {
+      "note": 30,
+      "rest": 30,
+      "dot": 14,
+      "backup": 0,
+      "forward": 0,
+      "chord": 0,
+      "tie": 0,
+      "tied": 0,
+      "grace": 0,
+      "time-modification": 0,
+      "transpose": 0,
+      "lyric": 0,
+      "key": 1,
+      "articulations": 0,
+      "implicitMeasures": 0
+    },
+    "archiveEntries": []
+  },
+  {
+    "id": "dorico-timesignatures",
+    "file": "originals/dorico-timesignatures.xml",
+    "software": [
+      "Dorico 4.3.20.1130"
+    ],
+    "declaredMusicXmlVersion": "3.1",
+    "format": "XML",
+    "parts": [
+      {
+        "id": "P1",
+        "voices": [
+          "1"
+        ],
+        "observedStaves": [
+          "1"
+        ],
+        "declaredStaves": 1,
+        "measures": 31
+      }
+    ],
+    "keys": [
+      "0/major"
+    ],
+    "times": [
+      "4/4",
+      "4/8",
+      "4/16",
+      "4/32",
+      "4/64",
+      "4/128",
+      "4/256",
+      "4/512",
+      "4/1024",
+      "8/16",
+      "16/16",
+      "32/16",
+      "64/16",
+      "128/16",
+      "256/16",
+      "512/16",
+      "1000/16",
+      "2/2",
+      "2+3/4",
+      "3/4 + 3/16",
+      "2/4",
+      "5/12"
+    ],
+    "structures": {
+      "note": 31,
+      "rest": 31,
+      "dot": 0,
+      "backup": 0,
+      "forward": 0,
+      "chord": 0,
+      "tie": 0,
+      "tied": 0,
+      "grace": 0,
+      "time-modification": 0,
+      "transpose": 0,
+      "lyric": 0,
+      "key": 1,
+      "articulations": 0,
+      "implicitMeasures": 0
+    },
+    "archiveEntries": []
+  },
+  {
+    "id": "dorico-articulation",
+    "file": "originals/dorico-articulation.xml",
+    "software": [
+      "Dorico 4.3.20.1130"
+    ],
+    "declaredMusicXmlVersion": "3.1",
+    "format": "XML",
+    "parts": [
+      {
+        "id": "P1",
+        "voices": [
+          "1"
+        ],
+        "observedStaves": [
+          "1"
+        ],
+        "declaredStaves": 1,
+        "measures": 10
+      }
+    ],
+    "keys": [
+      "0/major"
+    ],
+    "times": [
+      "5/4",
+      "4/4"
+    ],
+    "structures": {
+      "note": 48,
+      "rest": 0,
+      "dot": 0,
+      "backup": 0,
+      "forward": 0,
+      "chord": 0,
+      "tie": 0,
+      "tied": 0,
+      "grace": 0,
+      "time-modification": 0,
+      "transpose": 0,
+      "lyric": 0,
+      "key": 1,
+      "articulations": 48,
+      "implicitMeasures": 0
+    },
+    "archiveEntries": []
+  },
+  {
+    "id": "sibelius-colour",
+    "file": "originals/sibelius-colour.musicxml",
+    "software": [
+      "Sibelius 22.12.0",
+      "Direct export, not from Dolet"
+    ],
+    "declaredMusicXmlVersion": "3.0",
+    "format": "XML",
+    "parts": [
+      {
+        "id": "P1",
+        "voices": [
+          "1"
+        ],
+        "observedStaves": [
+          "1"
+        ],
+        "declaredStaves": 1,
+        "measures": 4
+      }
+    ],
+    "keys": [
+      "0/major"
+    ],
+    "times": [
+      "4/4"
+    ],
+    "structures": {
+      "note": 14,
+      "rest": 12,
+      "dot": 1,
+      "backup": 0,
+      "forward": 0,
+      "chord": 0,
+      "tie": 0,
+      "tied": 0,
+      "grace": 0,
+      "time-modification": 0,
+      "transpose": 0,
+      "lyric": 0,
+      "key": 1,
+      "articulations": 1,
+      "implicitMeasures": 0
+    },
+    "archiveEntries": []
+  },
+  {
+    "id": "sibelius-fermata",
+    "file": "originals/sibelius-fermata.musicxml",
+    "software": [
+      "Sibelius 22.12.0",
+      "Direct export, not from Dolet"
+    ],
+    "declaredMusicXmlVersion": "3.0",
+    "format": "XML",
+    "parts": [
+      {
+        "id": "P1",
+        "voices": [
+          "1"
+        ],
+        "observedStaves": [
+          "1"
+        ],
+        "declaredStaves": 1,
+        "measures": 18
+      }
+    ],
+    "keys": [
+      "0/major"
+    ],
+    "times": [
+      "4/4"
+    ],
+    "structures": {
+      "note": 18,
+      "rest": 10,
+      "dot": 0,
+      "backup": 0,
+      "forward": 0,
+      "chord": 0,
+      "tie": 0,
+      "tied": 0,
+      "grace": 0,
+      "time-modification": 0,
+      "transpose": 0,
+      "lyric": 0,
+      "key": 1,
+      "articulations": 0,
+      "implicitMeasures": 0
+    },
+    "archiveEntries": []
+  },
+  {
+    "id": "sibelius-keysignature",
+    "file": "originals/sibelius-keysignature.musicxml",
+    "software": [
+      "Sibelius 22.12.0",
+      "Direct export, not from Dolet"
+    ],
+    "declaredMusicXmlVersion": "3.0",
+    "format": "XML",
+    "parts": [
+      {
+        "id": "P1",
+        "voices": [
+          "1"
+        ],
+        "observedStaves": [
+          "1"
+        ],
+        "declaredStaves": 1,
+        "measures": 14
+      }
+    ],
+    "keys": [
+      "1/major",
+      "2/major",
+      "3/major",
+      "4/major",
+      "5/major",
+      "6/major",
+      "7/major",
+      "-1/major",
+      "-2/major",
+      "-3/major",
+      "-4/major",
+      "-5/major",
+      "-6/major",
+      "-7/major"
+    ],
+    "times": [
+      "4/4"
+    ],
+    "structures": {
+      "note": 14,
+      "rest": 14,
+      "dot": 0,
+      "backup": 0,
+      "forward": 0,
+      "chord": 0,
+      "tie": 0,
+      "tied": 0,
+      "grace": 0,
+      "time-modification": 0,
+      "transpose": 0,
+      "lyric": 0,
+      "key": 14,
+      "articulations": 0,
+      "implicitMeasures": 0
+    },
+    "archiveEntries": []
+  },
+  {
+    "id": "sibelius-restpositions",
+    "file": "originals/sibelius-restpositions.musicxml",
+    "software": [
+      "Sibelius 22.12.0",
+      "Direct export, not from Dolet"
+    ],
+    "declaredMusicXmlVersion": "3.0",
+    "format": "XML",
+    "parts": [
+      {
+        "id": "P1",
+        "voices": [
+          "1"
+        ],
+        "observedStaves": [
+          "1"
+        ],
+        "declaredStaves": 1,
+        "measures": 6
+      }
+    ],
+    "keys": [
+      "0/major"
+    ],
+    "times": [
+      "4/4",
+      "4/2"
+    ],
+    "structures": {
+      "note": 30,
+      "rest": 30,
+      "dot": 14,
+      "backup": 0,
+      "forward": 0,
+      "chord": 0,
+      "tie": 0,
+      "tied": 0,
+      "grace": 0,
+      "time-modification": 0,
+      "transpose": 0,
+      "lyric": 0,
+      "key": 1,
+      "articulations": 0,
+      "implicitMeasures": 0
+    },
+    "archiveEntries": []
+  },
+  {
+    "id": "sibelius-timesignatures",
+    "file": "originals/sibelius-timesignatures.musicxml",
+    "software": [
+      "Sibelius 22.12.0",
+      "Direct export, not from Dolet"
+    ],
+    "declaredMusicXmlVersion": "3.0",
+    "format": "XML",
+    "parts": [
+      {
+        "id": "P1",
+        "voices": [
+          "1"
+        ],
+        "observedStaves": [
+          "1"
+        ],
+        "declaredStaves": 1,
+        "measures": 17
+      }
+    ],
+    "keys": [
+      "0/major"
+    ],
+    "times": [
+      "2/4",
+      "2/2",
+      "3/2",
+      "3/4",
+      "3/8",
+      "4/4",
+      "5/4",
+      "5/8",
+      "6/4",
+      "6/8",
+      "7/8",
+      "9/8",
+      "12/8",
+      "126/4",
+      "1/64"
+    ],
+    "structures": {
+      "note": 17,
+      "rest": 17,
+      "dot": 0,
+      "backup": 0,
+      "forward": 0,
+      "chord": 0,
+      "tie": 0,
+      "tied": 0,
+      "grace": 0,
+      "time-modification": 0,
+      "transpose": 0,
+      "lyric": 0,
+      "key": 1,
+      "articulations": 0,
+      "implicitMeasures": 0
+    },
+    "archiveEntries": []
+  },
+  {
+    "id": "sibelius-articulation",
+    "file": "originals/sibelius-articulation.musicxml",
+    "software": [
+      "Sibelius 22.12.0",
+      "Direct export, not from Dolet"
+    ],
+    "declaredMusicXmlVersion": "3.0",
+    "format": "XML",
+    "parts": [
+      {
+        "id": "P1",
+        "voices": [
+          "1"
+        ],
+        "observedStaves": [
+          "1"
+        ],
+        "declaredStaves": 1,
+        "measures": 11
+      }
+    ],
+    "keys": [
+      "0/major"
+    ],
+    "times": [
+      "4/4"
+    ],
+    "structures": {
+      "note": 43,
+      "rest": 2,
+      "dot": 0,
+      "backup": 0,
+      "forward": 0,
+      "chord": 0,
+      "tie": 0,
+      "tied": 0,
+      "grace": 0,
+      "time-modification": 0,
+      "transpose": 0,
+      "lyric": 0,
+      "key": 1,
+      "articulations": 5,
+      "implicitMeasures": 0
+    },
+    "archiveEntries": []
+  },
+  {
+    "id": "finale-colour",
+    "file": "originals/finale-colour.musicxml",
+    "software": [
+      "Finale v25 for Mac"
+    ],
+    "declaredMusicXmlVersion": "3.1",
+    "format": "XML",
+    "parts": [
+      {
+        "id": "P1",
+        "voices": [
+          "1"
+        ],
+        "observedStaves": [
+          "1"
+        ],
+        "declaredStaves": 1,
+        "measures": 2
+      }
+    ],
+    "keys": [
+      "0/major"
+    ],
+    "times": [
+      "4/4"
+    ],
+    "structures": {
+      "note": 8,
+      "rest": 0,
+      "dot": 0,
+      "backup": 0,
+      "forward": 0,
+      "chord": 0,
+      "tie": 0,
+      "tied": 0,
+      "grace": 0,
+      "time-modification": 0,
+      "transpose": 0,
+      "lyric": 0,
+      "key": 1,
+      "articulations": 0,
+      "implicitMeasures": 0
+    },
+    "archiveEntries": []
+  },
+  {
+    "id": "finale-fermata",
+    "file": "originals/finale-fermata.musicxml",
+    "software": [
+      "Finale v25 for Mac"
+    ],
+    "declaredMusicXmlVersion": "3.1",
+    "format": "XML",
+    "parts": [
+      {
+        "id": "P1",
+        "voices": [
+          "1"
+        ],
+        "observedStaves": [
+          "1"
+        ],
+        "declaredStaves": 1,
+        "measures": 2
+      }
+    ],
+    "keys": [
+      "0/major"
+    ],
+    "times": [
+      "4/4"
+    ],
+    "structures": {
+      "note": 2,
+      "rest": 0,
+      "dot": 0,
+      "backup": 0,
+      "forward": 0,
+      "chord": 0,
+      "tie": 0,
+      "tied": 0,
+      "grace": 0,
+      "time-modification": 0,
+      "transpose": 0,
+      "lyric": 0,
+      "key": 1,
+      "articulations": 0,
+      "implicitMeasures": 0
+    },
+    "archiveEntries": []
+  },
+  {
+    "id": "finale-keysignature",
+    "file": "originals/finale-keysignature.musicxml",
+    "software": [
+      "Finale v25 for Mac"
+    ],
+    "declaredMusicXmlVersion": "3.1",
+    "format": "XML",
+    "parts": [
+      {
+        "id": "P1",
+        "voices": [
+          "1"
+        ],
+        "observedStaves": [
+          "1"
+        ],
+        "declaredStaves": 1,
+        "measures": 15
+      }
+    ],
+    "keys": [
+      "1/major",
+      "2/major",
+      "3/major",
+      "4/major",
+      "5/major",
+      "6/major",
+      "7/major",
+      "-1/major",
+      "-2/major",
+      "-3/major",
+      "-4/major",
+      "-5/major",
+      "-6/major",
+      "-7/major"
+    ],
+    "times": [
+      "4/4"
+    ],
+    "structures": {
+      "note": 15,
+      "rest": 15,
+      "dot": 0,
+      "backup": 0,
+      "forward": 0,
+      "chord": 0,
+      "tie": 0,
+      "tied": 0,
+      "grace": 0,
+      "time-modification": 0,
+      "transpose": 0,
+      "lyric": 0,
+      "key": 14,
+      "articulations": 0,
+      "implicitMeasures": 0
+    },
+    "archiveEntries": []
+  },
+  {
+    "id": "finale-restpositions",
+    "file": "originals/finale-restpositions.musicxml",
+    "software": [
+      "Finale v25 for Mac"
+    ],
+    "declaredMusicXmlVersion": "3.1",
+    "format": "XML",
+    "parts": [
+      {
+        "id": "P1",
+        "voices": [
+          "1"
+        ],
+        "observedStaves": [
+          "1"
+        ],
+        "declaredStaves": 1,
+        "measures": 6
+      }
+    ],
+    "keys": [
+      "0/major"
+    ],
+    "times": [
+      "4/4",
+      "4/2"
+    ],
+    "structures": {
+      "note": 30,
+      "rest": 30,
+      "dot": 14,
+      "backup": 0,
+      "forward": 0,
+      "chord": 0,
+      "tie": 0,
+      "tied": 0,
+      "grace": 0,
+      "time-modification": 0,
+      "transpose": 0,
+      "lyric": 0,
+      "key": 1,
+      "articulations": 0,
+      "implicitMeasures": 0
+    },
+    "archiveEntries": []
+  },
+  {
+    "id": "finale-timesignatures",
+    "file": "originals/finale-timesignatures.musicxml",
+    "software": [
+      "Finale v25 for Mac"
+    ],
+    "declaredMusicXmlVersion": "3.1",
+    "format": "XML",
+    "parts": [
+      {
+        "id": "P1",
+        "voices": [
+          "1"
+        ],
+        "observedStaves": [
+          "1"
+        ],
+        "declaredStaves": 1,
+        "measures": 8
+      }
+    ],
+    "keys": [
+      "0/major"
+    ],
+    "times": [
+      "4/4",
+      "100/4",
+      "1/32",
+      "9/8 + 2/4 + 3/16",
+      "3 + 3 + 2/8",
+      "3.5/8",
+      "2/2"
+    ],
+    "structures": {
+      "note": 8,
+      "rest": 8,
+      "dot": 0,
+      "backup": 0,
+      "forward": 0,
+      "chord": 0,
+      "tie": 0,
+      "tied": 0,
+      "grace": 0,
+      "time-modification": 0,
+      "transpose": 0,
+      "lyric": 0,
+      "key": 1,
+      "articulations": 0,
+      "implicitMeasures": 0
+    },
+    "archiveEntries": []
+  },
+  {
+    "id": "finale-articulation",
+    "file": "originals/finale-articulation.musicxml",
+    "software": [
+      "Finale v25 for Mac"
+    ],
+    "declaredMusicXmlVersion": "3.1",
+    "format": "XML",
+    "parts": [
+      {
+        "id": "P1",
+        "voices": [
+          "1"
+        ],
+        "observedStaves": [
+          "1"
+        ],
+        "declaredStaves": 1,
+        "measures": 5
+      }
+    ],
+    "keys": [
+      "0/major"
+    ],
+    "times": [
+      "4/4"
+    ],
+    "structures": {
+      "note": 19,
+      "rest": 1,
+      "dot": 0,
+      "backup": 0,
+      "forward": 0,
+      "chord": 0,
+      "tie": 0,
+      "tied": 0,
+      "grace": 0,
+      "time-modification": 0,
+      "transpose": 0,
+      "lyric": 0,
+      "key": 1,
+      "articulations": 18,
+      "implicitMeasures": 0
+    },
+    "archiveEntries": []
+  },
+  {
+    "id": "03d-Rhythm-DottedDurations-Factors",
+    "file": "originals/03d-Rhythm-DottedDurations-Factors.musicxml",
+    "software": [
+      "unknown"
+    ],
+    "declaredMusicXmlVersion": "4.0",
+    "format": "XML",
+    "parts": [
+      {
+        "id": "P1",
+        "voices": [
+          "1"
+        ],
+        "observedStaves": [
+          "1"
+        ],
+        "declaredStaves": 1,
+        "measures": 17
+      }
+    ],
+    "keys": [],
+    "times": [
+      "1/8",
+      "2/8",
+      "3/4",
+      "4/4",
+      "5/16",
+      "7/8",
+      "9/8",
+      "31/8",
+      "2/2"
+    ],
+    "structures": {
+      "note": 19,
+      "rest": 8,
+      "dot": 3,
+      "backup": 0,
+      "forward": 0,
+      "chord": 0,
+      "tie": 0,
+      "tied": 0,
+      "grace": 0,
+      "time-modification": 0,
+      "transpose": 0,
+      "lyric": 0,
+      "key": 0,
+      "articulations": 0,
+      "implicitMeasures": 0
+    },
+    "archiveEntries": []
+  },
+  {
+    "id": "13e-KeySignatures-MidMeasure-Change",
+    "file": "originals/13e-KeySignatures-MidMeasure-Change.musicxml",
+    "software": [
+      "unknown"
+    ],
+    "declaredMusicXmlVersion": "unknown",
+    "format": "XML",
+    "parts": [
+      {
+        "id": "P1",
+        "voices": [
+          "1"
+        ],
+        "observedStaves": [
+          "1"
+        ],
+        "declaredStaves": 1,
+        "measures": 1
+      }
+    ],
+    "keys": [
+      "2/unknown",
+      "-2/unknown",
+      "0/unknown",
+      "7/unknown"
+    ],
+    "times": [
+      "4/4"
+    ],
+    "structures": {
+      "note": 4,
+      "rest": 0,
+      "dot": 0,
+      "backup": 0,
+      "forward": 0,
+      "chord": 0,
+      "tie": 0,
+      "tied": 0,
+      "grace": 0,
+      "time-modification": 0,
+      "transpose": 0,
+      "lyric": 4,
+      "key": 4,
+      "articulations": 0,
+      "implicitMeasures": 0
+    },
+    "archiveEntries": []
+  },
+  {
+    "id": "33b-Spanners-Tie",
+    "file": "originals/33b-Spanners-Tie.musicxml",
+    "software": [
+      "unknown"
+    ],
+    "declaredMusicXmlVersion": "4.0",
+    "format": "XML",
+    "parts": [
+      {
+        "id": "P1",
+        "voices": [
+          "1"
+        ],
+        "observedStaves": [
+          "1"
+        ],
+        "declaredStaves": 1,
+        "measures": 2
+      }
+    ],
+    "keys": [
+      "0/unknown"
+    ],
+    "times": [
+      "4/4"
+    ],
+    "structures": {
+      "note": 2,
+      "rest": 0,
+      "dot": 0,
+      "backup": 0,
+      "forward": 0,
+      "chord": 0,
+      "tie": 2,
+      "tied": 2,
+      "grace": 0,
+      "time-modification": 0,
+      "transpose": 0,
+      "lyric": 0,
+      "key": 1,
+      "articulations": 0,
+      "implicitMeasures": 0
+    },
+    "archiveEntries": []
+  },
+  {
+    "id": "42a-MultiVoice-TwoVoicesOnStaff-Lyrics",
+    "file": "originals/42a-MultiVoice-TwoVoicesOnStaff-Lyrics.musicxml",
+    "software": [
+      "unknown"
+    ],
+    "declaredMusicXmlVersion": "4.0",
+    "format": "XML",
+    "parts": [
+      {
+        "id": "P1",
+        "voices": [
+          "1",
+          "2"
+        ],
+        "observedStaves": [
+          "1"
+        ],
+        "declaredStaves": 1,
+        "measures": 3
+      }
+    ],
+    "keys": [
+      "0/major"
+    ],
+    "times": [
+      "4/4"
+    ],
+    "structures": {
+      "note": 15,
+      "rest": 3,
+      "dot": 2,
+      "backup": 2,
+      "forward": 0,
+      "chord": 0,
+      "tie": 0,
+      "tied": 0,
+      "grace": 0,
+      "time-modification": 0,
+      "transpose": 0,
+      "lyric": 12,
+      "key": 1,
+      "articulations": 2,
+      "implicitMeasures": 0
+    },
+    "archiveEntries": []
+  },
+  {
+    "id": "46d-PickupMeasure-ImplicitMeasures",
+    "file": "originals/46d-PickupMeasure-ImplicitMeasures.musicxml",
+    "software": [
+      "unknown"
+    ],
+    "declaredMusicXmlVersion": "4.0",
+    "format": "XML",
+    "parts": [
+      {
+        "id": "P1",
+        "voices": [
+          "1"
+        ],
+        "observedStaves": [
+          "1"
+        ],
+        "declaredStaves": 1,
+        "measures": 4
+      }
+    ],
+    "keys": [
+      "0/major"
+    ],
+    "times": [
+      "4/4"
+    ],
+    "structures": {
+      "note": 9,
+      "rest": 1,
+      "dot": 0,
+      "backup": 0,
+      "forward": 0,
+      "chord": 0,
+      "tie": 0,
+      "tied": 0,
+      "grace": 0,
+      "time-modification": 0,
+      "transpose": 0,
+      "lyric": 0,
+      "key": 1,
+      "articulations": 0,
+      "implicitMeasures": 2
+    },
+    "archiveEntries": []
+  },
+  {
+    "id": "90a-Compressed-MusicXML",
+    "file": "originals/90a-Compressed-MusicXML.mxl",
+    "software": [
+      "Hand-crafted MusicXML file (Kate on KDE)"
+    ],
+    "declaredMusicXmlVersion": "2.0",
+    "format": "MXL",
+    "parts": [
+      {
+        "id": "P1",
+        "voices": [
+          "1"
+        ],
+        "observedStaves": [
+          "1"
+        ],
+        "declaredStaves": 1,
+        "measures": 1
+      }
+    ],
+    "keys": [
+      "3/major"
+    ],
+    "times": [
+      "2/2"
+    ],
+    "structures": {
+      "note": 4,
+      "rest": 0,
+      "dot": 0,
+      "backup": 0,
+      "forward": 0,
+      "chord": 0,
+      "tie": 0,
+      "tied": 0,
+      "grace": 0,
+      "time-modification": 0,
+      "transpose": 0,
+      "lyric": 0,
+      "key": 1,
+      "articulations": 0,
+      "implicitMeasures": 0
+    },
+    "archiveEntries": [
+      "META-INF/",
+      "META-INF/container.xml",
+      "20a-Compressed-MusicXML.xml",
+      "20a-Compressed-MusicXML.pdf"
+    ]
+  }
+]

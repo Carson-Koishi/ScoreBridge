@@ -1,0 +1,22 @@
+[
+  {
+    "id": "musescore-colour-repacked",
+    "file": "derived/musescore-colour-repacked.mxl",
+    "kind": "artificial-packaging-control",
+    "parent": "musescore-colour",
+    "license": "CC-BY-4.0",
+    "source": "https://doi.org/10.5281/zenodo.8305206",
+    "sha256": "e9cce4c2c4a8ee6f1f727afabb7d8967243828b053f819e7dc86e4e0146b401c",
+    "changes": "ScoreBridge local ZIP wrapping with Unicode main path; not a MuseScore MXL export. XML payload byte-identical."
+  },
+  {
+    "id": "musescore-colour-bad-crc",
+    "file": "derived/musescore-colour-bad-crc.mxl",
+    "kind": "artificial-packaging-control",
+    "parent": "musescore-colour",
+    "license": "CC-BY-4.0",
+    "source": "https://doi.org/10.5281/zenodo.8305206",
+    "sha256": "27fb06b6f05defb9fe14fd3f1349537f08fe969e7897a09ea2b7b2aa3d3df6e7",
+    "changes": "ScoreBridge local ZIP wrapping with Unicode main path; not a MuseScore MXL export. First C pitch byte changed to D without updating CRC."
+  }
+]

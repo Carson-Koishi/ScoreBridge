@@ -1,0 +1,228 @@
+[
+  {
+    "id": "echigo-jishi",
+    "file": "originals/Echigo-Jishi.mxl",
+    "sha256": "e22c3d5181cab2897ebeb8bde8baafe03ff207f939a5a3a520eabc958f50f575",
+    "source": "https://www.musicxml.com/music-in-musicxml/example-set/",
+    "download": "https://wpmedia.musicxml.com/wp-content/uploads/2021/06/Echigo-Jishi.mxl",
+    "retrieved": "2026-11-09",
+    "softwareFamily": "Finale",
+    "software": [
+      "Finale v27.0 for Mac"
+    ],
+    "kind": "external-complete-melody-export",
+    "license": "Public-domain dedication by Tom Potter; not project MIT",
+    "rights": [
+      "Transcription donated to the public domain, 2005 by Tom Potter"
+    ],
+    "referencePdf": "references/Echigo-Jishi.pdf",
+    "referenceSha256": "265daa9b799b7d97e068141cd5e1a426ebf5f8629f132dc4df958f1996792e26",
+    "referenceDownload": "https://wpmedia.musicxml.com/wp-content/uploads/2017/12/Echigo-Jishi.pdf",
+    "changes": "None: downloaded score and PDF bytes retained.",
+    "rootVersion": "4.0",
+    "doctypeVersion": "4.0",
+    "format": "MXL",
+    "partCount": 1,
+    "staffCount": 1,
+    "voiceIds": [
+      "1"
+    ],
+    "measureCount": 47,
+    "eventCount": 169,
+    "key": [
+      [
+        "0",
+        "major"
+      ]
+    ],
+    "time": [
+      [
+        "2",
+        "4"
+      ]
+    ],
+    "sourceQualifier": "Official page states Finale v27 exports may be hand-edited. Upstream MXL package unchanged here; not a locally repacked file or proof of untouched native packaging.",
+    "archiveMember": "Echigo-Jishi.musicxml",
+    "payloadSha256": "2eda7f04e115f6923c312377900a8a7923115a965b6ce82958afceccfa9d8008"
+  },
+  {
+    "id": "takai-yama",
+    "file": "originals/ZMS02-Takai-Yama.xml",
+    "sha256": "b5e35422652d4d625e04b608880918c22b57f8b87eab7742db3540ca02a1b95d",
+    "source": "https://www.daisyfield.com/music/htm/-genres/japan.htm",
+    "download": "https://www.daisyfield.com/music/jpm/xml/ZMS02-Takai-Yama.xml",
+    "retrieved": "2026-11-09",
+    "softwareFamily": "Finale",
+    "software": [
+      "Finale 2005 for Windows",
+      "Dolet Light for Finale 2005"
+    ],
+    "kind": "external-complete-melody-export",
+    "license": "Public-domain dedication by Tom Potter; not project MIT",
+    "rights": [
+      "Transcription donated to the public domain, 2006 by Tom Potter"
+    ],
+    "referencePdf": "references/ZMS02-Takai-Yama.pdf",
+    "referenceSha256": "cf94c82b068395ba5455fe0c90c643594a2690e72a4b9273659df936fea238aa",
+    "referenceDownload": "https://www.daisyfield.com/music/jpm/pdf/ZMS02-Takai-Yama.pdf",
+    "changes": "None: downloaded score and PDF bytes retained.",
+    "rootVersion": null,
+    "doctypeVersion": "1.0",
+    "format": "XML",
+    "partCount": 1,
+    "staffCount": 1,
+    "voiceIds": [
+      "1"
+    ],
+    "measureCount": 17,
+    "eventCount": 46,
+    "key": [
+      [
+        "0",
+        "minor"
+      ]
+    ],
+    "time": [
+      [
+        "2",
+        "4"
+      ]
+    ],
+    "sourceQualifier": "Author states original Finale notation converted using Finale and other tools; Dolet version retained."
+  },
+  {
+    "id": "sakura-koto",
+    "file": "originals/NGS04-Sakura-Koto.xml",
+    "sha256": "1e9b2aefafb97720d36cd74463fc971c023603a515034d63d8323641bafd9c21",
+    "source": "https://www.daisyfield.com/music/htm/-genres/japan.htm",
+    "download": "https://www.daisyfield.com/music/jpm/xml/NGS04-Sakura-Koto.xml",
+    "retrieved": "2026-11-09",
+    "softwareFamily": "Finale",
+    "software": [
+      "Finale 2005 for Windows",
+      "Dolet Light for Finale 2005"
+    ],
+    "kind": "external-complete-melody-export",
+    "license": "Public-domain dedication by Tom Potter; not project MIT",
+    "rights": [
+      "Transcription donated to the public domain, 2006 by Tom Potter"
+    ],
+    "referencePdf": "references/NGS04-Sakura-Koto.pdf",
+    "referenceSha256": "8cef0bdf9261328251ec7462753dd4659d314ecedf3c2422fff0bafa0e44c6b4",
+    "referenceDownload": "https://www.daisyfield.com/music/jpm/pdf/NGS04-Sakura-Koto.pdf",
+    "changes": "None: downloaded score and PDF bytes retained.",
+    "rootVersion": null,
+    "doctypeVersion": "1.0",
+    "format": "XML",
+    "partCount": 1,
+    "staffCount": 1,
+    "voiceIds": [
+      "1"
+    ],
+    "measureCount": 14,
+    "eventCount": 51,
+    "key": [
+      [
+        "-1",
+        "minor"
+      ]
+    ],
+    "time": [
+      [
+        "4",
+        "4"
+      ]
+    ],
+    "sourceQualifier": "Author states original Finale notation converted using Finale and other tools; Dolet version retained."
+  },
+  {
+    "id": "suiryo-bushi",
+    "file": "originals/JPM009-Suiryo-Bushi.xml",
+    "sha256": "9bd6ac4c9fef84cbfabe3081e425b8a0dc870a4e3a9656f516631cdd946c88af",
+    "source": "https://www.daisyfield.com/music/htm/-genres/japan.htm",
+    "download": "https://www.daisyfield.com/music/jpm/xml/JPM009-Suiryo-Bushi.xml",
+    "retrieved": "2026-11-09",
+    "softwareFamily": "Finale",
+    "software": [
+      "Finale 2005 for Windows",
+      "Dolet Light for Finale 2005"
+    ],
+    "kind": "external-complete-melody-export",
+    "license": "Public-domain dedication by Tom Potter; not project MIT",
+    "rights": [
+      "Transcription donated to the public domain, 2005 by Tom Potter"
+    ],
+    "referencePdf": "references/JPM009-Suiryo-Bushi.pdf",
+    "referenceSha256": "9cd55f2bb19525d2ff46e395ece8f0e410274623ebb6f6cfa90157a215091e8a",
+    "referenceDownload": "https://www.daisyfield.com/music/jpm/pdf/JPM009-Suiryo-Bushi.pdf",
+    "changes": "None: downloaded score and PDF bytes retained.",
+    "rootVersion": null,
+    "doctypeVersion": "1.0",
+    "format": "XML",
+    "partCount": 1,
+    "staffCount": 1,
+    "voiceIds": [
+      "1"
+    ],
+    "measureCount": 40,
+    "eventCount": 105,
+    "key": [
+      [
+        "0",
+        "major"
+      ]
+    ],
+    "time": [
+      [
+        "2",
+        "4"
+      ]
+    ],
+    "sourceQualifier": "Author states original Finale notation converted using Finale and other tools; Dolet version retained."
+  },
+  {
+    "id": "dodoitsu",
+    "file": "originals/JPM093-Dodoitsu.xml",
+    "sha256": "e0a66c200fc202ce8174b99aee617d44be6c28c0a0299f037dbf7eb2a0dcefeb",
+    "source": "https://www.daisyfield.com/music/htm/-genres/japan.htm",
+    "download": "https://www.daisyfield.com/music/jpm/xml/JPM093-Dodoitsu.xml",
+    "retrieved": "2026-11-09",
+    "softwareFamily": "Finale",
+    "software": [
+      "Finale 2005 for Windows",
+      "Dolet Light for Finale 2005"
+    ],
+    "kind": "external-complete-melody-export",
+    "license": "Public-domain dedication by Tom Potter; not project MIT",
+    "rights": [
+      "Transcription donated to the public domain, 2005 by Tom Potter"
+    ],
+    "referencePdf": "references/JPM093-Dodoitsu.pdf",
+    "referenceSha256": "30c08ddc8493c471425641d4e8269a49e64b16b3d3af0777f9794f9fa13b28cb",
+    "referenceDownload": "https://www.daisyfield.com/music/jpm/pdf/JPM093-Dodoitsu.pdf",
+    "changes": "None: downloaded score and PDF bytes retained.",
+    "rootVersion": null,
+    "doctypeVersion": "1.0",
+    "format": "XML",
+    "partCount": 1,
+    "staffCount": 1,
+    "voiceIds": [
+      "1"
+    ],
+    "measureCount": 25,
+    "eventCount": 127,
+    "key": [
+      [
+        "0",
+        "major"
+      ]
+    ],
+    "time": [
+      [
+        "4",
+        "4"
+      ]
+    ],
+    "sourceQualifier": "Author states original Finale notation converted using Finale and other tools; Dolet version retained."
+  }
+]

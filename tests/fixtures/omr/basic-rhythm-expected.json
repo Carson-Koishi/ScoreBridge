@@ -1,0 +1,143 @@
+{
+  "events": [
+    {
+      "pitch": 60,
+      "spelling": "C4",
+      "durationQ": 4.0,
+      "measure": "1",
+      "part": "P1",
+      "voice": "1"
+    },
+    {
+      "pitch": 62,
+      "spelling": "D4",
+      "durationQ": 2.0,
+      "measure": "2",
+      "part": "P1",
+      "voice": "1"
+    },
+    {
+      "pitch": null,
+      "spelling": "rest",
+      "durationQ": 2.0,
+      "measure": "2",
+      "part": "P1",
+      "voice": "1"
+    },
+    {
+      "pitch": 64,
+      "spelling": "E4",
+      "durationQ": 1.0,
+      "measure": "3",
+      "part": "P1",
+      "voice": "1"
+    },
+    {
+      "pitch": 65,
+      "spelling": "F4",
+      "durationQ": 0.5,
+      "measure": "3",
+      "part": "P1",
+      "voice": "1"
+    },
+    {
+      "pitch": 67,
+      "spelling": "G4",
+      "durationQ": 0.5,
+      "measure": "3",
+      "part": "P1",
+      "voice": "1"
+    },
+    {
+      "pitch": 69,
+      "spelling": "A4",
+      "durationQ": 0.25,
+      "measure": "3",
+      "part": "P1",
+      "voice": "1"
+    },
+    {
+      "pitch": 71,
+      "spelling": "B4",
+      "durationQ": 0.25,
+      "measure": "3",
+      "part": "P1",
+      "voice": "1"
+    },
+    {
+      "pitch": 72,
+      "spelling": "C5",
+      "durationQ": 0.25,
+      "measure": "3",
+      "part": "P1",
+      "voice": "1"
+    },
+    {
+      "pitch": 74,
+      "spelling": "D5",
+      "durationQ": 0.25,
+      "measure": "3",
+      "part": "P1",
+      "voice": "1"
+    },
+    {
+      "pitch": null,
+      "spelling": "rest",
+      "durationQ": 1.0,
+      "measure": "3",
+      "part": "P1",
+      "voice": "1"
+    },
+    {
+      "pitch": 67,
+      "spelling": "G4",
+      "durationQ": 1.5,
+      "measure": "4",
+      "part": "P1",
+      "voice": "1"
+    },
+    {
+      "pitch": 69,
+      "spelling": "A4",
+      "durationQ": 0.5,
+      "measure": "4",
+      "part": "P1",
+      "voice": "1"
+    },
+    {
+      "pitch": 71,
+      "spelling": "B4",
+      "durationQ": 2.0,
+      "measure": "4",
+      "part": "P1",
+      "voice": "1"
+    }
+  ],
+  "measures": [
+    {
+      "number": "1",
+      "keyFifths": "0",
+      "beats": "4",
+      "beatType": "4"
+    },
+    {
+      "number": "2",
+      "keyFifths": null,
+      "beats": null,
+      "beatType": null
+    },
+    {
+      "number": "3",
+      "keyFifths": null,
+      "beats": null,
+      "beatType": null
+    },
+    {
+      "number": "4",
+      "keyFifths": null,
+      "beats": null,
+      "beatType": null
+    }
+  ],
+  "provenance": "Extracted directly from original XML before recognition; not recognition output"
+}

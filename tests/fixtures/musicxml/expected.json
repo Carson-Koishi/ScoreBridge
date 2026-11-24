@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "eventFields": ["pitchSpelling", "pitchNumber", "durationQ", "writtenType", "dots", "sourceAccidental"],
+  "fixtures": [
+    {
+      "file": "c-major.musicxml", "fifths": 0, "mode": "major",
+      "measures": [
+        [["C4",60,"1","quarter",0,null],["D4",62,"1","quarter",0,null],["E4",64,"1","quarter",0,null],["F4",65,"1","quarter",0,null]],
+        [["G4",67,"1","quarter",0,null],["A4",69,"1","quarter",0,null],["B4",71,"1","quarter",0,null],["C5",72,"1","quarter",0,null]]
+      ]
+    },
+    {
+      "file": "g-major.musicxml", "fifths": 1, "mode": "major",
+      "measures": [
+        [["G4",67,"1","quarter",0,null],["A4",69,"1","quarter",0,null],["B4",71,"1","quarter",0,null],["C5",72,"1","quarter",0,null]],
+        [["D5",74,"1","quarter",0,null],["E5",76,"1","quarter",0,null],["F#5",78,"1","quarter",0,null],["G5",79,"1","quarter",0,null]]
+      ]
+    },
+    {
+      "file": "a-minor.musicxml", "fifths": 0, "mode": "minor",
+      "measures": [
+        [["A4",69,"1","quarter",0,null],["B4",71,"1","quarter",0,null],["C5",72,"1","quarter",0,null],["D5",74,"1","quarter",0,null]],
+        [["E5",76,"1","quarter",0,null],["F5",77,"1","quarter",0,null],["G5",79,"1","quarter",0,null],["A5",81,"1","quarter",0,null]]
+      ]
+    },
+    {
+      "file": "accidentals.musicxml", "fifths": 0, "mode": "major",
+      "measures": [
+        [["C#4",61,"1","quarter",0,"sharp"],["Db4",61,"1","quarter",0,"flat"],["C4",60,"1","quarter",0,"natural"],["F#4",66,"1","quarter",0,"sharp"]],
+        [["F#4",66,"1","quarter",0,null],["F4",65,"1","quarter",0,"natural"],["Bb4",70,"1","quarter",0,"flat"],["B4",71,"1","quarter",0,"natural"]]
+      ]
+    },
+    {
+      "file": "basic-rhythm.musicxml", "fifths": 0, "mode": "major",
+      "measures": [
+        [["C4",60,"4","whole",0,null]],
+        [["D4",62,"2","half",0,null],["rest",null,"2","half",0,null]],
+        [["E4",64,"1","quarter",0,null],["F4",65,"1/2","eighth",0,null],["G4",67,"1/2","eighth",0,null],["A4",69,"1/4","16th",0,null],["B4",71,"1/4","16th",0,null],["C5",72,"1/4","16th",0,null],["D5",74,"1/4","16th",0,null],["rest",null,"1","quarter",0,null]],
+        [["G4",67,"3/2","quarter",1,null],["A4",69,"1/2","eighth",0,null],["B4",71,"2","half",0,null]]
+      ]
+    }
+  ]
+}

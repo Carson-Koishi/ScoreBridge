@@ -1,0 +1,434 @@
+[
+  {
+    "id": "echigo-jishi",
+    "parse": "ok",
+    "conversion": "ok",
+    "diagnostics": [
+      {
+        "code": "IGNORED_NOTATION",
+        "severity": "warning",
+        "message": "当前模型未保留 measure/print 的演奏或排印信息；事件仍按原谱书写顺序保留。",
+        "source": {
+          "partId": "P1",
+          "measureIndex": 0,
+          "measureNumber": "1",
+          "childIndex": 0
+        }
+      },
+      {
+        "code": "IGNORED_NOTATION",
+        "severity": "warning",
+        "message": "当前模型未保留 measure/direction 的演奏或排印信息；事件仍按原谱书写顺序保留。",
+        "source": {
+          "partId": "P1",
+          "measureIndex": 0,
+          "measureNumber": "1",
+          "childIndex": 2
+        }
+      },
+      {
+        "code": "IGNORED_NOTATION",
+        "severity": "warning",
+        "message": "当前模型未保留 note/stem 的演奏或排印信息；事件仍按原谱书写顺序保留。",
+        "source": {
+          "partId": "P1",
+          "measureIndex": 0,
+          "measureNumber": "1",
+          "childIndex": 4,
+          "eventIndex": 0
+        }
+      },
+      {
+        "code": "IGNORED_NOTATION",
+        "severity": "warning",
+        "message": "当前模型未保留 note/beam 的演奏或排印信息；事件仍按原谱书写顺序保留。",
+        "source": {
+          "partId": "P1",
+          "measureIndex": 0,
+          "measureNumber": "1",
+          "childIndex": 4,
+          "eventIndex": 0
+        }
+      },
+      {
+        "code": "IGNORED_NOTATION",
+        "severity": "warning",
+        "message": "当前模型未保留 note/lyric 的演奏或排印信息；事件仍按原谱书写顺序保留。",
+        "source": {
+          "partId": "P1",
+          "measureIndex": 10,
+          "measureNumber": "11",
+          "childIndex": 2,
+          "eventIndex": 1
+        }
+      },
+      {
+        "code": "IGNORED_NOTATION",
+        "severity": "warning",
+        "message": "当前模型未保留 note/notations/slur 的演奏或排印信息；事件仍按原谱书写顺序保留。",
+        "source": {
+          "partId": "P1",
+          "measureIndex": 38,
+          "measureNumber": "39",
+          "childIndex": 1,
+          "eventIndex": 1
+        }
+      },
+      {
+        "code": "IGNORED_NOTATION",
+        "severity": "warning",
+        "message": "当前模型未保留 measure/barline 的演奏或排印信息；事件仍按原谱书写顺序保留。",
+        "source": {
+          "partId": "P1",
+          "measureIndex": 46,
+          "measureNumber": "47",
+          "childIndex": 2
+        }
+      }
+    ],
+    "measures": 47,
+    "events": 169,
+    "ties": 0
+  },
+  {
+    "id": "takai-yama",
+    "parse": "ok",
+    "conversion": "ok",
+    "diagnostics": [
+      {
+        "code": "IGNORED_NOTATION",
+        "severity": "warning",
+        "message": "当前模型未保留 measure/sound 的演奏或排印信息；事件仍按原谱书写顺序保留。",
+        "source": {
+          "partId": "P1",
+          "measureIndex": 0,
+          "measureNumber": "1",
+          "childIndex": 1
+        }
+      },
+      {
+        "code": "IGNORED_NOTATION",
+        "severity": "warning",
+        "message": "当前模型未保留 measure/direction 的演奏或排印信息；事件仍按原谱书写顺序保留。",
+        "source": {
+          "partId": "P1",
+          "measureIndex": 0,
+          "measureNumber": "1",
+          "childIndex": 2
+        }
+      },
+      {
+        "code": "IGNORED_NOTATION",
+        "severity": "warning",
+        "message": "当前模型未保留 note/stem 的演奏或排印信息；事件仍按原谱书写顺序保留。",
+        "source": {
+          "partId": "P1",
+          "measureIndex": 0,
+          "measureNumber": "1",
+          "childIndex": 3,
+          "eventIndex": 0
+        }
+      },
+      {
+        "code": "IGNORED_NOTATION",
+        "severity": "warning",
+        "message": "当前模型未保留 note/beam 的演奏或排印信息；事件仍按原谱书写顺序保留。",
+        "source": {
+          "partId": "P1",
+          "measureIndex": 1,
+          "measureNumber": "2",
+          "childIndex": 1,
+          "eventIndex": 1
+        }
+      },
+      {
+        "code": "IGNORED_NOTATION",
+        "severity": "warning",
+        "message": "当前模型未保留 note/notations/slur 的演奏或排印信息；事件仍按原谱书写顺序保留。",
+        "source": {
+          "partId": "P1",
+          "measureIndex": 1,
+          "measureNumber": "2",
+          "childIndex": 1,
+          "eventIndex": 1
+        }
+      },
+      {
+        "code": "IGNORED_NOTATION",
+        "severity": "warning",
+        "message": "当前模型未保留 measure/barline 的演奏或排印信息；事件仍按原谱书写顺序保留。",
+        "source": {
+          "partId": "P1",
+          "measureIndex": 16,
+          "measureNumber": "17",
+          "childIndex": 2
+        }
+      }
+    ],
+    "measures": 17,
+    "events": 46,
+    "ties": 0
+  },
+  {
+    "id": "sakura-koto",
+    "parse": "ok",
+    "conversion": "ok",
+    "diagnostics": [
+      {
+        "code": "IGNORED_NOTATION",
+        "severity": "warning",
+        "message": "当前模型未保留 measure/direction 的演奏或排印信息；事件仍按原谱书写顺序保留。",
+        "source": {
+          "partId": "P1",
+          "measureIndex": 0,
+          "measureNumber": "1",
+          "childIndex": 1
+        }
+      },
+      {
+        "code": "IGNORED_NOTATION",
+        "severity": "warning",
+        "message": "当前模型未保留 note/stem 的演奏或排印信息；事件仍按原谱书写顺序保留。",
+        "source": {
+          "partId": "P1",
+          "measureIndex": 0,
+          "measureNumber": "1",
+          "childIndex": 4,
+          "eventIndex": 0
+        }
+      },
+      {
+        "code": "IGNORED_NOTATION",
+        "severity": "warning",
+        "message": "当前模型未保留 note/lyric 的演奏或排印信息；事件仍按原谱书写顺序保留。",
+        "source": {
+          "partId": "P1",
+          "measureIndex": 0,
+          "measureNumber": "1",
+          "childIndex": 4,
+          "eventIndex": 0
+        }
+      },
+      {
+        "code": "IGNORED_NOTATION",
+        "severity": "warning",
+        "message": "当前模型未保留 note/notations/slur 的演奏或排印信息；事件仍按原谱书写顺序保留。",
+        "source": {
+          "partId": "P1",
+          "measureIndex": 2,
+          "measureNumber": "3",
+          "childIndex": 0,
+          "eventIndex": 0
+        }
+      },
+      {
+        "code": "IGNORED_NOTATION",
+        "severity": "warning",
+        "message": "当前模型未保留 note/beam 的演奏或排印信息；事件仍按原谱书写顺序保留。",
+        "source": {
+          "partId": "P1",
+          "measureIndex": 3,
+          "measureNumber": "4",
+          "childIndex": 2,
+          "eventIndex": 1
+        }
+      },
+      {
+        "code": "IGNORED_NOTATION",
+        "severity": "warning",
+        "message": "当前模型未保留 note/notations/articulations 的演奏或排印信息；事件仍按原谱书写顺序保留。",
+        "source": {
+          "partId": "P1",
+          "measureIndex": 10,
+          "measureNumber": "11",
+          "childIndex": 2,
+          "eventIndex": 0
+        }
+      },
+      {
+        "code": "IGNORED_NOTATION",
+        "severity": "warning",
+        "message": "当前模型未保留 measure/barline 的演奏或排印信息；事件仍按原谱书写顺序保留。",
+        "source": {
+          "partId": "P1",
+          "measureIndex": 13,
+          "measureNumber": "14",
+          "childIndex": 8
+        }
+      }
+    ],
+    "measures": 14,
+    "events": 51,
+    "ties": 0
+  },
+  {
+    "id": "suiryo-bushi",
+    "parse": "ok",
+    "conversion": "ok",
+    "diagnostics": [
+      {
+        "code": "IGNORED_NOTATION",
+        "severity": "warning",
+        "message": "当前模型未保留 measure/direction 的演奏或排印信息；事件仍按原谱书写顺序保留。",
+        "source": {
+          "partId": "P1",
+          "measureIndex": 0,
+          "measureNumber": "0",
+          "childIndex": 1
+        }
+      },
+      {
+        "code": "IGNORED_NOTATION",
+        "severity": "warning",
+        "message": "当前模型未保留 note/stem 的演奏或排印信息；事件仍按原谱书写顺序保留。",
+        "source": {
+          "partId": "P1",
+          "measureIndex": 0,
+          "measureNumber": "0",
+          "childIndex": 2,
+          "eventIndex": 0
+        }
+      },
+      {
+        "code": "IGNORED_NOTATION",
+        "severity": "warning",
+        "message": "当前模型未保留 note/beam 的演奏或排印信息；事件仍按原谱书写顺序保留。",
+        "source": {
+          "partId": "P1",
+          "measureIndex": 0,
+          "measureNumber": "0",
+          "childIndex": 2,
+          "eventIndex": 0
+        }
+      },
+      {
+        "code": "IGNORED_NOTATION",
+        "severity": "warning",
+        "message": "当前模型未保留 note/notations/dynamics 的演奏或排印信息；事件仍按原谱书写顺序保留。",
+        "source": {
+          "partId": "P1",
+          "measureIndex": 0,
+          "measureNumber": "0",
+          "childIndex": 2,
+          "eventIndex": 0
+        }
+      },
+      {
+        "code": "IGNORED_NOTATION",
+        "severity": "warning",
+        "message": "当前模型未保留 note/notations/fermata 的演奏或排印信息；事件仍按原谱书写顺序保留。",
+        "source": {
+          "partId": "P1",
+          "measureIndex": 30,
+          "measureNumber": "30",
+          "childIndex": 1,
+          "eventIndex": 0
+        }
+      },
+      {
+        "code": "IGNORED_NOTATION",
+        "severity": "warning",
+        "message": "当前模型未保留 measure/barline 的演奏或排印信息；事件仍按原谱书写顺序保留。",
+        "source": {
+          "partId": "P1",
+          "measureIndex": 39,
+          "measureNumber": "39",
+          "childIndex": 2
+        }
+      }
+    ],
+    "measures": 40,
+    "events": 105,
+    "ties": 6
+  },
+  {
+    "id": "dodoitsu",
+    "parse": "ok",
+    "conversion": "unsupported",
+    "diagnostics": [
+      {
+        "code": "IGNORED_NOTATION",
+        "severity": "warning",
+        "message": "当前模型未保留 measure/direction 的演奏或排印信息；事件仍按原谱书写顺序保留。",
+        "source": {
+          "partId": "P1",
+          "measureIndex": 0,
+          "measureNumber": "0",
+          "childIndex": 1
+        }
+      },
+      {
+        "code": "IGNORED_NOTATION",
+        "severity": "warning",
+        "message": "当前模型未保留 note/stem 的演奏或排印信息；事件仍按原谱书写顺序保留。",
+        "source": {
+          "partId": "P1",
+          "measureIndex": 0,
+          "measureNumber": "0",
+          "childIndex": 2,
+          "eventIndex": 0
+        }
+      },
+      {
+        "code": "IGNORED_NOTATION",
+        "severity": "warning",
+        "message": "当前模型未保留 note/beam 的演奏或排印信息；事件仍按原谱书写顺序保留。",
+        "source": {
+          "partId": "P1",
+          "measureIndex": 0,
+          "measureNumber": "0",
+          "childIndex": 2,
+          "eventIndex": 0
+        }
+      },
+      {
+        "code": "IGNORED_NOTATION",
+        "severity": "warning",
+        "message": "当前模型未保留 note/notations/dynamics 的演奏或排印信息；事件仍按原谱书写顺序保留。",
+        "source": {
+          "partId": "P1",
+          "measureIndex": 0,
+          "measureNumber": "0",
+          "childIndex": 2,
+          "eventIndex": 0
+        }
+      },
+      {
+        "code": "IGNORED_NOTATION",
+        "severity": "warning",
+        "message": "当前模型未保留 measure/barline 的演奏或排印信息；事件仍按原谱书写顺序保留。",
+        "source": {
+          "partId": "P1",
+          "measureIndex": 24,
+          "measureNumber": "24",
+          "childIndex": 3
+        }
+      },
+      {
+        "code": "MEASURE_LENGTH_MISMATCH",
+        "severity": "warning",
+        "message": "小节实际跨度与拍号长度不一致；保留原始时间轴，未自动补齐或截断。",
+        "source": {
+          "partId": "P1",
+          "measureIndex": 24,
+          "measureNumber": "24",
+          "childIndex": 0
+        }
+      },
+      {
+        "code": "UNSUPPORTED_POLYPHONY",
+        "severity": "error",
+        "message": "所选 voice 含和弦或重叠事件，当前仅转换单音旋律。",
+        "source": {
+          "partId": "P1",
+          "measureIndex": 9,
+          "measureNumber": "9",
+          "childIndex": 1,
+          "eventIndex": 1
+        }
+      }
+    ],
+    "measures": 25,
+    "events": 127
+  }
+]
